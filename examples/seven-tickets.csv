@@ -1,0 +1,8 @@
+Ticket,Fictional account,Build,Report
+T01,A,Demo 14,"I saved my list filter. After I refreshed, all projects came back."
+T02,B,Demo 14,"The form says 10 MB. My 6 MB PDF says Too large."
+T03,A,Demo 14,"The same filter disappeared again after reload."
+T04,C,Demo 14,"A 1 MB PDF worked. A 6 MB PDF got Too large on the same form."
+T05,A,Demo 14,"I can reapply the filter, but I need to do that every time I refresh."
+T06,D,Demo 14,"I saw Saved, then reopened the workspace. My draft isn't in the list."
+T07,A,Demo 14,"One more detail about the filter. The saved list still shows up if I select it again."

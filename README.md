@@ -4,6 +4,8 @@ Official desktop downloads and practical testing examples for people shipping ap
 
 **[Download for Mac or Windows](https://devworkroom.com/?utm_source=github&utm_medium=readme#downloads)** · [See App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) · [Compare plans](https://devworkroom.com/account/?utm_source=github&utm_medium=readme#pricing)
 
+**Running a small support queue?** [Try the seven-ticket triage exercise](examples/weekly-triage.md) and copy the questions into your next release review.
+
 ## Give a developer a bug they can reproduce
 
 “Uploads are broken” leaves a developer guessing. Try sending **“A 1 MB file works. A 6 MB file gets ‘Too large’ even though the limit is 10 MB.”**
