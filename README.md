@@ -29,6 +29,10 @@ In our local size check, **ConfigGuard** compared two configuration snapshots an
 
 These are local validation results with fictional data. No files were sent to a live service.
 
+## Test a CSV importer with Python
+
+[Run five small cases](examples/python-csv-check.md) to see why a quoted comma, a missing field and an empty quantity need different checks. Both snippets use the Python standard library.
+
 ## Check a WooCommerce price update
 
 [Try the three-product puzzle](examples/woocommerce-price-check.md). Two products have the wrong price, yet the total matches. The exercise includes a staging CSV, a control product and a report template.
