@@ -29,6 +29,13 @@ In our local size check, **ConfigGuard** compared two configuration snapshots an
 
 These are local validation results with fictional data. No files were sent to a live service.
 
+## Test a mobile release
+
+Two manual exercises with fictional data and a report you can copy into your tracker.
+
+- **[iOS · Correct a form error at the largest text size](examples/ios-dynamic-type.md)** — Compare the same step with the keyboard open and closed.
+- **[Android · Rotate a half-finished form](examples/android-rotation.md)** — Catch a draft that keeps the note but loses its delivery choice.
+
 ## Choose your next step
 
 - **Testing a site you control?** [App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) offers browser checks for verified public HTTPS sites.
