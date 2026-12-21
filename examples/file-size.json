@@ -1,0 +1,16 @@
+{
+  "title": "6 MB file rejected despite a 10 MB limit",
+  "environment": {"platform": "Local demo", "build": "size-check-b"},
+  "steps": [
+    "Choose a 1 MB test file.",
+    "Reset the form.",
+    "Choose a 6 MB file of the same type."
+  ],
+  "expected": "Both files fit the stated 10 MB limit.",
+  "actual": "1 MB is accepted. 6 MB returns Too large.",
+  "logs": [
+    "Test account • tester@example.invalid",
+    "1 MB • Accepted",
+    "6 MB • Too large"
+  ]
+}

@@ -1,2 +1,38 @@
-# devworkroom-downloads
-Official DevWorkroom desktop downloads. Product and support: https://devworkroom.com
+# DevWorkroom
+
+Official desktop downloads and practical testing examples for people shipping apps and websites.
+
+**[Download for Mac or Windows](https://devworkroom.com/?utm_source=github&utm_medium=readme#downloads)** · [See App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) · [Compare plans](https://devworkroom.com/account/?utm_source=github&utm_medium=readme#pricing)
+
+## Give a developer a bug they can reproduce
+
+“Uploads are broken” leaves a developer guessing. Try sending **“A 1 MB file works. A 6 MB file gets ‘Too large’ even though the limit is 10 MB.”**
+
+1. Hold the account, file type and build constant. Change just the size.
+2. Record the exact error alongside one example that worked.
+3. Check the approved limit with the person responsible for the app. After a fix, repeat both tests.
+
+[Copy a blank issue template](examples/bug-report.md) · [Open the free report worksheet](https://devworkroom.com/bug-report/?utm_source=resource&utm_medium=github&utm_campaign=upload_example)
+
+### Try the sample in DevWorkroom
+
+Save [file-size.json](examples/file-size.json) and load it in [Bug Capsule](https://devworkroom.com/tools/?product=capsule&utm_source=github). Review the steps, expected result and filtered log. In this fictional example the test email becomes `[REDACTED EMAIL]`. Always check for private details before sharing a report.
+
+In our local size check, **ConfigGuard** compared two configuration snapshots and flagged `MAX_UPLOAD_MB changed`. The report identifies the setting. A separate review of the demo configuration showed the limit had dropped from 10 MB to 5 MB.
+
+| Test file | First check | After restoring the demo limit |
+| --- | --- | --- |
+| 1 MB | Accepted | Accepted |
+| 6 MB | Too large | Accepted |
+
+These are local validation results with fictional data. No files were sent to a live service.
+
+## Choose your next step
+
+- **Testing a site you control?** [App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) offers browser checks for verified public HTTPS sites.
+- **Learning to build an app?** [Read the basic guide](https://devworkroom.com/guide/?utm_source=github) or [explore sample reports](https://devworkroom.com/examples/?utm_source=github).
+- **Ready to run a tool?** [Create an account](https://devworkroom.com/account/?utm_source=github&utm_medium=readme#create-account) and choose a subscription.
+
+The basic guide and blank report are free. Tool runs and full guides require a subscription.
+
+For help, email [DevWorkroom support](mailto:support@devworkroom.com). Keep credentials, customer information and private logs out of public issues.
