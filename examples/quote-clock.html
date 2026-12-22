@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en-AU">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>One quote, two tabs — a clock experiment</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#102b38;color:#fff;font:1rem/1.45 system-ui,sans-serif}
+main{width:min(100%,42rem);margin:auto;padding:clamp(.8rem,4vw,1.75rem)}
+h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.09;letter-spacing:-.035em;margin:.55rem 0 .8rem}
+p{margin:.6rem 0 1rem}small{color:#a2ebd3;font-weight:750;letter-spacing:.06em}
+label,button{cursor:pointer}fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-weight:650;padding:0 0 .4rem}
+.choices,.pair{display:grid;gap:.55rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.choices{grid-template-columns:repeat(3,minmax(0,1fr))}button{background:transparent;color:inherit;border:1px solid #7f9daa;border-radius:.6rem;font:inherit;font-weight:720;padding:.45rem .25rem;min-height:2.85rem}
+:focus-visible{outline:3px solid #ffe366;outline-offset:3px}article :focus-visible{outline-color:#5632c4}
+button[aria-pressed="true"]{background:#a2ebd3;color:#102b38;border-color:#a2ebd3}
+article{display:flex;flex-direction:column;min-width:0;text-align:center;background:white;color:#102b38;border-radius:.9rem;padding:.9rem .45rem .5rem;overflow-wrap:anywhere}
+article span{font-size:.93rem}article b{font-size:1.07rem}article strong{font-size:1.8rem;margin:.55rem 0}
+article button{width:100%;margin-top:auto;background:#a2ebd3;color:#102b38;border:none}
+article button.stale{background:#ffbd8a}label{min-height:3rem;display:flex;align-items:center;gap:.5rem;margin:.5rem 0;line-height:1.3}
+input{width:1.3rem;height:1.3rem;flex-shrink:0;accent-color:#a2ebd3}
+#out{border-left:.25rem solid #ffbd8a;padding:.2rem 0 .2rem .85rem;margin:.9rem 0}
+details{padding-top:.6rem;border-top:1px solid #64808b}summary{cursor:pointer;color:#a2ebd3;font-weight:bold;min-height:2.8rem;padding:.45rem 0}
+@media(max-width:22rem){article{font-size:.9rem}article b{font-size:.94rem}}@media(max-width:17rem){.choices,.pair{grid-template-columns:1fr}}
+</style>
+<main>
+<small>QUOTE Q18 &nbsp; / &nbsp; OFFLINE SIMULATION</small>
+<h1>Can the old tab still book the job?</h1>
+<p>This $840 quote expires at <b>17:00</b> on 23 December in Sydney. Pick a time and try either button. Nothing gets sent or booked.</p>
+<fieldset><legend>Test clock · Sydney (UTC+11)</legend>
+<div class="choices">
+<button data-minute="1019" aria-pressed="false">16:59</button>
+<button data-minute="1020" aria-pressed="false">17:00</button>
+<button data-minute="1021" aria-pressed="true">17:01</button>
+</div></fieldset>
+<label><input type="checkbox" id="refresh"> Recheck the quote when I return to the old tab</label>
+<div class="pair">
+<article aria-label="Original tab"><b>Left open</b><span>since 16:59</span><strong>$840</strong><button id="old">Accept</button></article>
+<article aria-label="Fresh tab"><b>Opened again</b><span id="now">at 17:01</span><strong>$840</strong><button id="fresh">Request update</button></article>
+</div>
+<p id="out" role="status" aria-live="polite"></p>
+<details><summary>What does this test prove?</summary>
+<p>The old tab remembers the time it opened. The simulated booking check uses the time you selected. A button can be wrong even when the booking decision is right.</p>
+<p>Compare 16:59 with exactly 17:00, then try the recheck. It updates the old label on return. If someone stays on the page across the deadline, a return event alone will never fire. Test that path separately.</p></details>
+<noscript>This example needs JavaScript. The companion article also works without it.</noscript>
+</main>
+<script>
+'use strict'
+const byId = id => document.getElementById(id)
+const clock = [...document.querySelectorAll('[data-minute]')]
+const refresh = byId('refresh')
+const output = byId('out')
+const expiry = 17 * 60
+const opened = expiry - 1
+let minute = expiry + 1
+const label = time => time < expiry ? 'Accept' : 'Request update'
+function show() {
+  for (const tick of clock) {
+    const active = Number(tick.dataset.minute) === minute
+    tick.setAttribute('aria-pressed',String(active))
+    if (active) byId('now').textContent = 'at ' + tick.textContent
+  }
+  const old = byId('old')
+  old.textContent = label(refresh.checked ? minute : opened)
+  byId('fresh').textContent = label(minute)
+  old.classList.toggle('stale',old.textContent !== label(minute))
+  output.textContent = 'Try the button in the original tab. What would the booking check say?'
+}
+function simulate(which) {
+  const action = byId(which).textContent
+  const result = action === 'Request update'
+    ? 'The customer would see an update request form. No request sent.'
+    : minute < expiry
+      ? 'The quote is still valid. The simulated booking check would pass.'
+      : 'Expired. The simulated booking check rejected the attempt. No booking created.'
+  output.textContent = (which === 'old' ? 'Original tab · ' : 'Fresh tab · ') + result
+}
+for (const tick of clock) tick.onclick = () => { minute = Number(tick.dataset.minute); show() }
+for (const which of ['old','fresh']) byId(which).onclick = () => simulate(which)
+refresh.onchange = show
+show()
+</script>
+</html>

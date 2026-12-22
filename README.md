@@ -46,6 +46,14 @@ Two manual exercises with fictional data and a report you can copy into your tra
 - **[iOS · Correct a form error at the largest text size](examples/ios-dynamic-type.md)** — Compare the same step with the keyboard open and closed.
 - **[Android · Rotate a half-finished form](examples/android-rotation.md)** — Catch a draft that keeps the note but loses its delivery choice.
 
+## Could a customer book an expired quote?
+
+[Try the two-tab exercise](examples/quote-clock.md). The $840 quote expired at 17:00. One tab still says **Accept**. Find out what happened before reporting a booking at the old price.
+
+For a one-off report, copy the ticket at the end of the exercise. If your team retests quotes after every release, Bug Capsule can turn your observations into numbered steps and filter common private details from logs. In our local check, Bug Capsule replaced the test email in [this sample ticket](examples/quote-ticket.json) with `[REDACTED EMAIL]`. Review the output before sharing. You still test the booking yourself.
+
+[Compare subscriptions for repeat testing](https://devworkroom.com/?utm_source=github&utm_medium=readme&utm_campaign=quote_clock#pricing)
+
 ## Trace a missing workshop signup alert
 
 [Try the two-inbox exercise](examples/workshop-inboxes.md). One team got the email. The other missed it. See how an earlier test changes which website edit is worth investigating. Includes two sample timelines for ChangeTrace.

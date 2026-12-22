@@ -1,0 +1,18 @@
+{
+  "title": "Quote Q18 still shows Accept in a tab left open past 17:00",
+  "environment": {
+    "platform": "web",
+    "os": "Fictional staging exercise",
+    "appVersion": "quote-clock-1"
+  },
+  "steps": [
+    "Open fictional quote Q18 at 16:59 Sydney time on 23 December 2026. Leave it open.",
+    "Advance the test clock to 17:01. Open the same quote again in a second tab.",
+    "Compare both buttons. Try Accept in the original tab in the simulation."
+  ],
+  "expected": "At and after 17:00 both tabs should offer Request update. No booking should be created.",
+  "actual": "Only the original tab still shows Accept. Selecting it returns Expired. No booking is created.",
+  "logs": [
+    "17:01 Sydney  •  Q18  •  demo@example.invalid  •  Expired"
+  ]
+}
