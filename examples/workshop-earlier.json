@@ -1,0 +1,36 @@
+{
+  "incident": {
+    "environment": "staging",
+    "service": "workshop",
+    "at": "2026-12-17T09:52:00+11:00"
+  },
+  "dependencies": [
+    "mail"
+  ],
+  "events": [
+    {
+      "environment": "staging",
+      "service": "mail",
+      "id": "a",
+      "summary": "Changed the team routing rule",
+      "at": "2026-12-17T09:40:00+11:00",
+      "kind": "change"
+    },
+    {
+      "environment": "staging",
+      "service": "workshop",
+      "id": "b",
+      "summary": "Changed the workshop email template",
+      "at": "2026-12-17T10:00:00+11:00",
+      "kind": "change"
+    },
+    {
+      "environment": "staging",
+      "service": "workshop",
+      "id": "c",
+      "summary": "Edited the reminder subject",
+      "at": "2026-12-17T10:17:00+11:00",
+      "kind": "change"
+    }
+  ]
+}

@@ -46,6 +46,10 @@ Two manual exercises with fictional data and a report you can copy into your tra
 - **[iOS · Correct a form error at the largest text size](examples/ios-dynamic-type.md)** — Compare the same step with the keyboard open and closed.
 - **[Android · Rotate a half-finished form](examples/android-rotation.md)** — Catch a draft that keeps the note but loses its delivery choice.
 
+## Trace a missing workshop signup alert
+
+[Try the two-inbox exercise](examples/workshop-inboxes.md). One team got the email. The other missed it. See how an earlier test changes which website edit is worth investigating. Includes two sample timelines for ChangeTrace.
+
 ## Choose your next step
 
 - **Testing a site you control?** [App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) offers browser checks for verified public HTTPS sites.
