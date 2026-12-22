@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Which order costs less? · DevWorkroom maker worksheet</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f4efdf;color:#143a33;font:1rem/1.45 system-ui,sans-serif;margin:0 auto;padding:clamp(9px,3vw,30px);max-width:810px;font-variant-numeric:tabular-nums}
+header{background:#102f2b;color:#fff9e9;border-radius:19px;padding:clamp(17px,4vw,31px)}
+h1,h2,p{margin:0}
+h1{font-size:clamp(25px,5vw,40px);line-height:1.12;letter-spacing:-.045em}
+h2{font-size:1.15rem}
+#outcome{color:#ffda85;font-size:clamp(23px,4.7vw,38px);font-weight:750;line-height:1.15;display:block;margin:12px 0 8px;overflow-wrap:anywhere}
+#detail{font-size:.95rem}
+main{padding:0 5px}
+.flex{display:flex;flex-wrap:wrap;gap:9px;align-items:end;margin:17px 0}
+.flex label{flex:1 1 120px}
+input,button{color:inherit;background:white;border:1px solid #b6bcae;border-radius:9px;padding:9px;font:inherit;font-size:1rem;min-height:44px}
+button{font-weight:660;cursor:pointer;background:#fff9eb}
+button:hover{background:#b1eac9}
+:focus-visible{outline:3px solid #145aa2;outline-offset:2px}
+input{width:100%;min-width:0;display:block}
+input[aria-invalid=true]{border:2px solid #aa2e16}
+label,th{font-weight:600;font-size:.9rem}
+table{width:100%;border-spacing:0 5px;table-layout:fixed}
+th,td{text-align:left;padding:3px}
+th:first-child{width:38%}
+thead th{font-size:1rem}
+td{overflow-wrap:anywhere}
+thead th:not(:first-child){padding:6px 8px;border-bottom:3px solid #a39776}
+thead th.best{border-color:#106041;background:#acefc7}
+tbody tr:nth-child(5) th,tbody tr:nth-child(5) td{border-top:1px dashed #93866a;padding-top:10px}
+tbody tr:last-child{background:#ffda85;font-weight:bold}
+tbody tr:last-child>*{padding-block:10px}
+small{font-size:.84rem;line-height:1.4;display:block}
+section{margin:10px 0;padding:13px 0;border-block:1px solid #d1c8ae}
+section p{margin-top:6px;font-size:.94rem}
+footer{padding:6px 0 16px;color:#405c53}
+@media(max-width:440px){th:first-child{width:37%}th,td{font-size:.84rem}input{padding:6px}button{padding:8px}.flex{gap:7px}.flex label{flex-basis:105px}#detail{font-size:.88rem}#date{max-width:100%}}
+@media print{body{padding:0;background:white;font-size:10pt}header{color:#102f2b;background:white;border:1px solid;padding:12px}#outcome{color:inherit;font-size:18pt}button,.online{display:none}input{border:none;padding:2px;min-height:0}th,td{padding:2px}table{border-spacing:0 2px}h1{font-size:20pt}}
+</style>
+<header>
+<h1>Which order costs less?</h1>
+<div role="status" aria-live="polite" aria-atomic="true">
+<output id="outcome">Compare the two quotes below.</output>
+<p id="detail">Open this page in a browser with JavaScript enabled.</p>
+</div>
+</header>
+<main>
+<div class="flex"><label>Jars needed<input id="need" inputmode="numeric" value="25"></label><button id="less">Try 24</button><button id="more">Try 25</button></div>
+<small>Try both quantities. Then edit the two sample quotes below. The prices are in US dollars. One jar can stand for one box, tin or bottle.</small>
+<table aria-label="Compare two suppliers">
+<thead><tr><th>Whole cases</th><th id="a" scope="col">Quote A</th><th id="b" scope="col">Quote B</th></tr></thead>
+<tbody>
+<tr><th scope="row">Jars per case</th><td><input aria-label="A jars per case" inputmode="numeric" id="sizeA" value="12"></td><td><input aria-label="B jars per case" inputmode="numeric" id="sizeB" value="10"></td></tr>
+<tr><th scope="row">Case price ($)</th><td><input aria-label="A case price" inputmode="decimal" id="priceA" value="18.00"></td><td><input aria-label="B case price" inputmode="decimal" id="priceB" value="17.00"></td></tr>
+<tr><th scope="row">Delivery ($)</th><td><input aria-label="A delivery" inputmode="decimal" id="shipA" value="8.00"></td><td><input aria-label="B delivery" inputmode="decimal" id="shipB" value="4.00"></td></tr>
+<tr><th scope="row">Min. cases</th><td><input aria-label="A minimum cases" inputmode="numeric" id="minA" value="1"></td><td><input aria-label="B minimum cases" inputmode="numeric" id="minB" value="1"></td></tr>
+<tr><th scope="row">Cases to buy</th><td id="casesA"></td><td id="casesB"></td></tr>
+<tr><th scope="row">Jars left over</th><td id="spareA"></td><td id="spareB"></td></tr>
+<tr><th scope="row">Total due</th><td id="dueA"></td><td id="dueB"></td></tr>
+</tbody></table>
+<div class="flex"><label>Quotes checked on (optional)<input type="date" id="date"></label><button id="reset">Reset sample</button><button id="print">Print</button></div>
+<section>
+<h2>What are the spare jars worth to you?</h2>
+<p>Round up to full cases and meet each supplier’s minimum. Multiply by the case price and add delivery once. This compares cash due now. You may prefer more stock for your next batch.</p>
+<p>Use identical items and the same tax basis. Enter the actual delivery charge for each order size. Confirm the quote date and delivery deadline. No other fees or price breaks are included.</p>
+</section>
+<footer><small>DevWorkroom · Free maker worksheet · Fictional starting prices</small><small>This worksheet runs offline. It never sends your figures anywhere.</small></footer>
+</main>
+<script>
+'use strict'
+const el=id=>document.getElementById(id)
+const dollars=n=>'$'+Math.floor(n/100).toLocaleString('en-US')+'.'+String(n%100).padStart(2,'0')
+function read(id,money=false){
+ const field=el(id),raw=field.value.trim()
+ const s=money&&raw.startsWith('.')?'0'+raw:raw
+ const good=(money?/^\d{1,5}(?:\.\d{1,2})?$/:/^\d{1,5}$/).test(s)&&(id.startsWith('ship')||Number(s)>0)
+ field.setAttribute('aria-invalid',String(!good))
+ if(!good)return NaN
+ return money?Math.round(Number(s)*100):Number(s)
+}
+function calculate(){
+ const need=read('need')
+ const results=['A','B'].map(letter=>{
+  const size=read('size'+letter),price=read('price'+letter,true),ship=read('ship'+letter,true),min=read('min'+letter)
+  const cases=Math.max(min,Math.ceil(need/size))
+  return {cases,spare:size*cases-need,due:cases*price+ship,letter}
+ })
+ const [a,b]=results,ok=results.every(r=>Number.isSafeInteger(r.due))
+ for (const r of results){
+  for(const key of ['cases','spare','due'])el(key+r.letter).textContent=ok?(key==='due'?dollars(r.due):r[key].toLocaleString('en-US')):'—'
+  el(r.letter.toLowerCase()).classList.toggle('best',ok&&r.due<Math.max(a.due,b.due))
+ }
+ el('print').disabled=!ok
+ el('outcome').textContent=!ok?'Check the highlighted figures.':a.due===b.due?'Both cost '+dollars(a.due)+'.':'Quote '+(a.due<b.due?'A':'B')+' costs '+dollars(Math.abs(a.due-b.due))+' less.'
+ el('detail').textContent=ok?'A delivers '+(a.spare+need).toLocaleString('en-US')+' for '+dollars(a.due)+'. B delivers '+(b.spare+need).toLocaleString('en-US')+' for '+dollars(b.due)+'.':'Use 1–99,999 whole units or cases. Prices can have up to five digits and two decimals. Only delivery can be zero.'
+}
+for (const input of document.querySelectorAll('input'))input.addEventListener('input',calculate)
+el('less').onclick=()=>{el('need').value=24;calculate()}
+el('more').onclick=()=>{el('need').value=25;calculate()}
+el('reset').onclick=()=>{for(const input of document.querySelectorAll('input'))input.value=input.defaultValue;calculate()}
+el('print').onclick=()=>window.print()
+calculate()
+</script>
+</html>
