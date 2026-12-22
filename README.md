@@ -58,6 +58,14 @@ For a one-off report, copy the ticket at the end of the exercise. If your team r
 
 [Try the two-inbox exercise](examples/workshop-inboxes.md). One team got the email. The other missed it. See how an earlier test changes which website edit is worth investigating. Includes two sample timelines for ChangeTrace.
 
+## Could a tutor tell the class count changed?
+
+[Compare two class registers](examples/second-save.md). Both show eight learners, then nine. Try the correction with a keyboard and a screen reader. The free lesson includes an offline example and a ticket you can copy.
+
+For teams repeating these checks on each release, Bug Capsule turns your observations into numbered steps and filters common sensitive details. In the two [sample reports](examples/register-reports.json), it masked a fictional tutor email and kept the first save and the correction separate. Review the output before sharing. You still check speech and focus yourself.
+
+[Compare DevWorkroom subscriptions](https://devworkroom.com/#pricing)
+
 ## Choose your next step
 
 - **Testing a site you control?** [App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) offers browser checks for verified public HTTPS sites.

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Both say Saved. Which one gets announced? | DevWorkroom</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:system-ui,sans-serif;color:#102d3c;background:#f8f6ee;font-size:100%;line-height:1.5}
+main{max-width:51rem;padding:clamp(.9rem,4vw,2.5rem);margin:auto;overflow-wrap:anywhere}
+h1,h2,p{margin:0} h1{max-width:20ch;line-height:1.04;font-size:clamp(2rem,6vw,3.45rem);letter-spacing:-.04em;text-wrap:balance;margin:.6rem 0 1rem}
+.top,b,small{font-weight:750}
+.top{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.top:before{content:"";display:inline-block;width:.77rem;height:.77rem;background:#fdac25;margin-right:.5rem;border-radius:50%;border:1px solid #754000}
+mark{background:#ffdc7f;color:inherit;padding:0 .11em}
+ul{padding-left:1.2rem;margin:.7rem 0 0}
+li+li{margin-top:.45rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18rem,100%),1fr));gap:.85rem;margin:1.2rem 0}
+section{background:white;padding:1rem;border-radius:1rem;border:2px solid #183a47}
+h2{font-size:1.1rem;letter-spacing:-.012em;margin-bottom:.65rem}
+button{display:block;width:100%;background:#123e50;color:white;font:inherit;font-weight:700;cursor:pointer;min-height:3rem;border:2px solid #123e50;border-radius:.5rem;margin-top:.55rem;padding:.55rem}
+.light{background:white;color:#123e50}
+button:hover{background:#0b675f;color:white}
+:focus-visible{outline:3px solid #ae3605;outline-offset:3px}
+.note{background:#daf2e9;color:#0b4e41;padding:.75rem;border-radius:.55rem;min-height:3rem;font-weight:700;margin-top:.8rem}
+.note:empty{background:#f4f5f2}
+.note:empty:before{content:""}
+details{border-block-start:1px solid #84999d;margin-top:1rem;padding-top:.8rem}
+summary{font-weight:700;cursor:pointer;min-height:2.75rem;padding:.35rem .2rem}
+p+p{margin-top:.7rem}
+footer{margin-top:1.35rem;font-size:.91rem;color:#425867}
+code{font-size:1em}
+@media (forced-colors:active){:focus-visible{outline-color:Highlight}.note{border:1px solid CanvasText}}
+</style>
+<main>
+<header>
+<p class="top">Two-minute test · Class register</p>
+<h1>Both say <mark>Saved.</mark><br>Which one gets announced?</h1>
+<p>One learner arrived late. Try each register with your screen reader running. Both buttons work by keyboard.</p>
+<ul>
+<li>Save <b>8</b> first, then correct the count to <b>9</b>. Pause after each step. Keep focus on the button and listen.</li>
+<li>Note the exact words you hear, if any, before reading the text below the buttons. No screen reader? Leave speech untested.</li>
+</ul>
+</header>
+<noscript>This offline exercise needs JavaScript. The companion text lesson also works on its own.</noscript>
+<div class="grid">
+<section aria-labelledby="one">
+<h2 id="one">Register A</h2>
+<button aria-label="Save 8 present in register A">Save 8 present</button>
+<button class="light" aria-label="Correct to 9 in register A">Correct to 9</button>
+<p class="note"></p>
+</section>
+<section aria-labelledby="two">
+<h2 id="two">Register B</h2>
+<button aria-label="Save 8 present in register B">Save 8 present</button>
+<button class="light" aria-label="Correct to 9 in register B">Correct to 9</button>
+<p class="note" role="status" aria-atomic="true"></p>
+</section>
+</div>
+<p><b>What changed?</b> Compare the message, the announcement and the location of keyboard focus after each action. Reload to start over.</p>
+<details>
+<summary>Reveal the difference</summary>
+<p>Register A changes plain text. Register B updates a region that already has <code>role="status"</code>. That gives assistive technology a way to announce the new text without moving focus. Both keep the message visible until the next action.</p>
+<p>Speech can vary by browser, screen reader and settings. A screenshot alone cannot tell you what someone heard. If a message was skipped or repeated, note the exact combination you tested.</p>
+</details>
+<details>
+<summary>Take this back to a real release</summary>
+<p>On an authorised test copy, use a dummy class. Save once and then correct the count. For each action, record the visible result, the words announced and where focus landed. Reopen the record separately to check what was stored.</p>
+<p>Run the same steps on the next build with the same browser and screen reader. Keep any untested result marked as such. Leave learner details out of the report.</p>
+</details>
+<footer>DevWorkroom · Fictional exercise. Nothing is sent or saved to a database. The page produces no audio of its own.</footer>
+</main>
+<script>
+for (const panel of document.querySelectorAll('section')) {
+  const [save, edit] = panel.querySelectorAll('button')
+  const note = panel.querySelector('.note')
+  save.onclick = () => { note.textContent = 'Saved. 8 present.' }
+  edit.onclick = () => { note.textContent = 'Updated. 9 present.' }
+}
+</script>
+</html>

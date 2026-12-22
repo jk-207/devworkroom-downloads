@@ -1,0 +1,60 @@
+[
+  {
+    "format": "bug-capsule",
+    "schema": 1,
+    "title": "Attendance correction in register A",
+    "environment": {
+      "platform": "web",
+      "os": "Fictional offline fixture",
+      "appVersion": "register-A"
+    },
+    "steps": [
+      {
+        "number": 1,
+        "action": "Open register A in the offline exercise."
+      },
+      {
+        "number": 2,
+        "action": "Activate Save 8 present. Pause before moving focus."
+      },
+      {
+        "number": 3,
+        "action": "Activate Correct to 9. Compare the displayed count and the status markup."
+      }
+    ],
+    "expected": "The visible confirmation should identify the action and count. The update should be exposed as a status message.",
+    "actual": "Saved. 8 present. Then Updated. 9 present. The message uses an ordinary paragraph. Screen reader speech untested. No database.",
+    "logs": [
+      "[REDACTED EMAIL] • A • 8 then 9"
+    ]
+  },
+  {
+    "format": "bug-capsule",
+    "schema": 1,
+    "title": "Attendance correction in register B",
+    "environment": {
+      "platform": "web",
+      "os": "Fictional offline fixture",
+      "appVersion": "register-B"
+    },
+    "steps": [
+      {
+        "number": 1,
+        "action": "Open register B in the offline exercise."
+      },
+      {
+        "number": 2,
+        "action": "Activate Save 8 present. Pause before moving focus."
+      },
+      {
+        "number": 3,
+        "action": "Activate Correct to 9. Compare the displayed count and the status markup."
+      }
+    ],
+    "expected": "The visible confirmation should identify the action and count. The update should be exposed as a status message.",
+    "actual": "Saved. 8 present. Then Updated. 9 present. The message uses a status region. Screen reader speech untested. No database.",
+    "logs": [
+      "[REDACTED EMAIL] • B • 8 then 9"
+    ]
+  }
+]
