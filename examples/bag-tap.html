@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which button got the tap? · DevWorkroom</title>
+<style>
+* {box-sizing:border-box}
+:root {font:100%/1.4 system-ui,sans-serif;background:#f3efdf;color:#102e30}
+body {max-width:35rem;margin:auto;padding:clamp(.75rem,3vw,1.4rem)}
+small {font-weight:800;letter-spacing:.08em}
+h1 {font-size:clamp(1.8rem,6vw,2.7rem);line-height:1.07;letter-spacing:-.035em;margin:.38em 0}
+p {margin:.65em 0}
+fieldset {border:0;padding:0;margin:1.2rem 0 .65rem;display:flex;flex-wrap:wrap;gap:.4rem}
+legend {font-weight:700}
+label {display:inline-flex;align-items:center;gap:.35em;padding:.65rem .4rem;cursor:pointer}
+input {width:1.15rem;height:1.15rem;accent-color:#185a49;margin:0}
+#shop {padding:1rem;border:2px solid #102e30;border-radius:1rem;background:#fffefa;max-width:27rem}
+.item {display:flex;gap:1rem;align-items:center;margin-bottom:1rem}
+svg {width:4rem;min-width:3.4rem;border-radius:.55rem}
+.item b {font-size:1.3rem}
+button {font:inherit;cursor:pointer;color:inherit;border:0}
+:focus-visible {outline:4px solid #1064ff;outline-offset:2px}
+.actions {position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.add {flex:1 1 144px;min-height:64px;border-radius:12px;background:#164e42;color:white;position:relative;font-weight:bold;display:flex;align-items:center;justify-content:center;padding:9px 34px}
+.add::after {position:absolute;right:6px;content:"+";display:grid;place-items:center;width:22px;height:22px;color:#143028;background:#fff58e;border-radius:50%;font:700 20px/1 system-ui}
+.help {display:grid;place-items:center;background:transparent;width:56px;min-height:64px;padding:0}
+.help span {display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:#fed3bd;border:2px solid #102e30;font-weight:900;font-size:1.4rem}
+#shop[data-layout="A"] .actions {padding-right:64px}
+#shop[data-layout="A"] .help {position:absolute;right:0;width:96px;justify-items:end;padding-right:6px}
+#shop.show .help {background:#ff542e55;outline:2px dashed #ba3818;outline-offset:-2px}
+#shop.show .add {outline:2px dashed #064334;outline-offset:-2px}
+#shop :focus-visible {box-shadow:0 0 0 4px #4290ff}
+output {display:block;margin-top:.75rem;border-radius:.4rem;padding:.65rem;background:#e4f4df;font-weight:bold}
+details {margin:.6rem 0}
+summary {cursor:pointer;font-weight:700}
+footer {font-size:.92rem;border-top:1px solid #b8b9aa;padding:.9em 0}
+</style>
+<small>DEVWORKROOM · PRACTICE SHOP</small>
+<h1>You tapped Add to bag.<br>Why did Help open?</h1>
+<p>Tap the words on the green button, then its yellow plus. Read the result after each tap. Switch layouts and repeat.</p>
+<fieldset><legend>Layout</legend><label><input type="radio" name="mode" checked value="A"> A · Original</label><label><input type="radio" name="mode" value="B"> B · Revised</label></fieldset>
+<main id="shop" data-layout="A">
+<div class="item">
+<svg viewBox="0 0 80 80" aria-hidden="true"><rect width="80" height="80" fill="#fbe099"/><path d="M27 35V24a13 13 0 1 1 26 0v11" fill="none" stroke="#123930" stroke-width="4"/><path d="M17 26h46l4 43H13Z" fill="#c54129"/><path fill="#fff1bf" d="M40 31l-13 17h6l-9 11h32l-9-11h6z"/><path stroke="#fff1bf" stroke-width="4" d="M40 58v6"/></svg>
+<div><b>Pine tote</b><br>Fictional item</div>
+</div>
+<div class="actions">
+<button class="add" type="button">Add to bag</button>
+<button class="help" type="button" aria-label="Help"><span aria-hidden="true">?</span></button>
+</div>
+<output role="status" aria-live="polite">A · No taps yet</output>
+</main>
+<label><input type="checkbox" id="reveal"> Show button boundaries</label>
+<details><summary>Why the two taps differ</summary>
+<p>In A, Help is wider than its visible circle. It covers the plus. In B, the buttons take up separate space. Try the question mark in both layouts too.</p>
+<p>Press Tab to focus each button. Enter and Space activate the focused button, so keyboard success alone cannot establish what receives a tap.</p>
+</details>
+<footer>Offline demonstration. No cart, help desk, account or network requests. No purchase is possible.</footer>
+<script>
+const shop=document.getElementById('shop'), result=shop.querySelector('output')
+let count=0
+function tell(text){result.textContent=shop.dataset.layout+' · '+text}
+document.querySelectorAll('[name=mode]').forEach(input=>input.onchange=()=>{shop.dataset.layout=input.value;count=0;tell('No taps yet')})
+function show(){shop.classList.toggle('show',document.getElementById('reveal').checked)}
+document.getElementById('reveal').onchange=show
+document.querySelector('[name=mode]:checked').onchange()
+show()
+for(const [selector,message] of [['.add','Added to bag'],['.help','Help opened']]){
+ shop.querySelector(selector).onclick=()=>tell((++count)+' · '+message)
+}
+</script>
+</html>

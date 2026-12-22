@@ -1,0 +1,68 @@
+[
+  {
+    "format": "bug-capsule",
+    "schema": 1,
+    "title": "Check the plus on Add to bag in layout A",
+    "environment": {
+      "platform": "web",
+      "os": "Desktop Chrome, 320 and 388 CSS pixels",
+      "appVersion": "practice-shop-A"
+    },
+    "steps": [
+      {
+        "number": 1,
+        "action": "Choose layout A in the offline practice shop."
+      },
+      {
+        "number": 2,
+        "action": "Click the words Add to bag. Read the result."
+      },
+      {
+        "number": 3,
+        "action": "Click the yellow plus in the green button. Read the result."
+      },
+      {
+        "number": 4,
+        "action": "Click the question mark and check Help."
+      }
+    ],
+    "expected": "The first two clicks add the tote. The question mark opens Help.",
+    "actual": "Both widths, in order. Added to bag. Help opened. Help opened.",
+    "logs": [
+      "Fictional training note for [REDACTED EMAIL]"
+    ]
+  },
+  {
+    "format": "bug-capsule",
+    "schema": 1,
+    "title": "Check the plus on Add to bag in layout B",
+    "environment": {
+      "platform": "web",
+      "os": "Desktop Chrome, 320 and 388 CSS pixels",
+      "appVersion": "practice-shop-B"
+    },
+    "steps": [
+      {
+        "number": 1,
+        "action": "Choose layout B in the offline practice shop."
+      },
+      {
+        "number": 2,
+        "action": "Click the words Add to bag. Read the result."
+      },
+      {
+        "number": 3,
+        "action": "Click the yellow plus in the green button. Read the result."
+      },
+      {
+        "number": 4,
+        "action": "Click the question mark and check Help."
+      }
+    ],
+    "expected": "The first two clicks add the tote. The question mark opens Help.",
+    "actual": "Both widths, in order. Added to bag. Added to bag. Help opened.",
+    "logs": [
+      "Fictional training note for [REDACTED EMAIL]"
+    ]
+  }
+]
