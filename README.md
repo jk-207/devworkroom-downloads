@@ -4,6 +4,8 @@ Official desktop downloads and practical testing examples for people shipping ap
 
 **[Download for Mac or Windows](https://devworkroom.com/?utm_source=github&utm_medium=readme#downloads)** · [See App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) · [Compare plans](https://devworkroom.com/account/?utm_source=github&utm_medium=readme#pricing)
 
+**A customer ordered blue. Why does the cart say red?** [Try the two-person shop test](examples/cart-switch.md) with a teammate. The illustrated exercise includes a 20-second clip, hidden answers and a sample report file.
+
 **Running a small support queue?** [Try the seven-ticket triage exercise](examples/weekly-triage.md) and copy the questions into your next release review.
 
 ## Give a developer a bug they can reproduce

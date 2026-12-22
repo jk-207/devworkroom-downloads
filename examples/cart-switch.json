@@ -1,0 +1,8 @@
+{
+  "title": "Blue selected, red in cart",
+  "environment": {"platform":"Web","browser":"Chrome","build":"demo-shop-01"},
+  "steps":["Start with an empty cart.","Open the red mug. Select blue.","Add one mug to the cart."],
+  "expected":"One blue mug",
+  "actual":"One red mug",
+  "logs":["Cart opened • buyer@example.invalid","Selected BLUE","Cart line RED"]
+}
