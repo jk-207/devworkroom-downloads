@@ -1,0 +1,28 @@
+{
+  "tables": {
+    "orders": [
+      {
+        "order": "P1",
+        "matches": 2
+      },
+      {
+        "order": "P2",
+        "matches": 0
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "orders",
+      "field": "matches",
+      "type": "required"
+    },
+    {
+      "table": "orders",
+      "field": "matches",
+      "type": "range",
+      "min": 1,
+      "max": 1
+    }
+  ]
+}
