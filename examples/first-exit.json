@@ -1,0 +1,31 @@
+{
+  "format": "bug-capsule",
+  "schema": 1,
+  "title": "Certificate after the first exit",
+  "environment": {
+    "platform": "web",
+    "os": "Fictional course test",
+    "appVersion": "4.1"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "action": "Start Studio lighting with a fresh test enrolment at the same starting point."
+    },
+    {
+      "number": 2,
+      "action": "Finish the last activity. Check that the player shows 100%."
+    },
+    {
+      "number": 3,
+      "action": "Select Exit course once. Record the time."
+    },
+    {
+      "number": 4,
+      "action": "Two minutes later, check the training record and certificate before reopening the lesson."
+    }
+  ],
+  "expected": "The record shows Complete and the certificate is available within two minutes of exit.",
+  "actual": "After one exit and two minutes, the record shows In progress and the certificate is locked.",
+  "logs": []
+}

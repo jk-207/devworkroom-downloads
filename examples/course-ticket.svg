@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="560" viewBox="0 0 1050 560" font-family="Arial, Helvetica, sans-serif">
+  <title>At 09:02 the certificate is still locked</title>
+  <desc>Fictional Studio lighting course. The learner reaches 100 percent and exits. Two minutes later the certificate is unavailable.</desc>
+  <defs>
+    <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#8295ac"/></pattern>
+  </defs>
+  <rect width="1050" height="560" rx="24" fill="#142642"/>
+  <path d="M0 110H1050" stroke="#435572" stroke-width="2"/>
+  <g fill="#ecf3ff" font-weight="bold" font-size="37">
+    <text x="52" y="72">Studio lighting</text>
+    <text x="991" y="72" text-anchor="end" font-family="monospace">09:02</text>
+  </g>
+  <g transform="translate(52 154)">
+    <text font-size="31" letter-spacing="3" font-weight="bold" fill="#9bead7" y="36">COURSE PLAYER</text>
+    <text x="-8" y="193" fill="#f6f8fb" font-size="154" letter-spacing="-7" font-weight="bold">100%</text>
+    <rect y="230" width="406" height="25" rx="12.5" fill="#7ce9c7"/>
+    <path d="M102 230v25m101-25v25m102-25v25" stroke="#142642" stroke-width="6"/>
+    <text y="334" font-size="36" font-weight="bold" fill="#eaf3ff">Exited at 09:00</text>
+  </g>
+  <path d="M526 146v370" stroke="#65748f" stroke-width="2" stroke-dasharray="9 9"/>
+  <g transform="translate(591 157)">
+    <rect x="9" y="10" width="397" height="242" rx="11" fill="#080f25"/>
+    <rect width="397" height="242" rx="11" fill="#fff9e6"/>
+    <rect x="13" y="13" width="371" height="216" rx="4" fill="none" stroke="#c4a96f" stroke-width="3"/>
+    <path d="M13 64V13H64ZM333 13h51v51ZM384 178v51h-51ZM13 178v51h51Z" fill="url(#dots)"/>
+    <text x="199" y="83" font-family="Georgia, serif" font-size="42" font-weight="bold" text-anchor="middle" fill="#142642">Certificate</text>
+    <path d="M100 115h198M75 137h248M143 191h111" stroke="#a79d89" stroke-width="6" stroke-linecap="round"/>
+    <g transform="translate(273 125) rotate(8 56 70)">
+      <path d="M24 59V35a35 35 0 0 1 70 0V59" stroke="#142642" stroke-width="19" fill="none"/>
+      <rect x="1" y="49" width="116" height="90" rx="15" fill="#ffa050" stroke="#142642" stroke-width="6"/>
+      <circle cx="59" cy="84" r="12" fill="#142642"/>
+      <path d="M59 84v26" stroke="#142642" stroke-width="11" stroke-linecap="round"/>
+    </g>
+    <text x="199" y="339" fill="#ffb271" font-weight="bold" font-size="68" text-anchor="middle">Locked</text>
+  </g>
+</svg>
