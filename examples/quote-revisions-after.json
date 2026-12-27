@@ -1,0 +1,49 @@
+{
+  "tables": {
+    "versions": [
+      {
+        "version": "Q41-R1"
+      },
+      {
+        "version": "Q41-R2"
+      },
+      {
+        "version": "Q57-R1"
+      }
+    ],
+    "handoffs": [
+      {
+        "job": "Q41",
+        "version": "Q41-R2"
+      },
+      {
+        "job": "Q57",
+        "version": "Q57-R1"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "versions",
+      "field": "version",
+      "type": "required"
+    },
+    {
+      "table": "versions",
+      "field": "version",
+      "type": "unique"
+    },
+    {
+      "table": "handoffs",
+      "field": "version",
+      "type": "required"
+    },
+    {
+      "table": "handoffs",
+      "field": "version",
+      "type": "reference",
+      "targetTable": "versions",
+      "targetField": "version"
+    }
+  ]
+}
