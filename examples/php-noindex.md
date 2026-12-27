@@ -40,7 +40,15 @@ Open [the eight-case PHP exercise](php-noindex.php), choose **Download raw file*
 php php-noindex.php
 ```
 
-The file uses fictional inputs. It reads no environment values, makes no network requests and changes no settings. The script prints both outputs and checks them against expected results. Case B is the second input in the script.
+The file uses fictional inputs. It reads no environment values, makes no network requests and changes no settings. The script prints both outputs and checks them against expected results. Look at **Input 2**. Both builds in the picture use this one input.
+
+```text
+Input 2  'false'
+   cast   <meta name="robots" content="noindex">
+   strict (no tag)
+```
+
+Build B uses the `cast` line. Build C uses the `strict` line. The change from B to C is in the code.
 
 For this exercise, the team accepts exactly four spellings. Missing, blank, uppercase and mistyped inputs stop the check for human review.
 

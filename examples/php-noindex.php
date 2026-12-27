@@ -18,15 +18,16 @@ function markup(bool $exclude): string
 }
 
 $cases = [
-    // Label, raw input, old cast, expected decision under our strict policy.
-    ['A', '0',     false, false],
-    ['B', 'false', true,  false],
-    ['C', 'true',  true,  true ],
-    ['D', '1',     true,  true ],
-    ['E', false,   false, null ],
-    ['F', '',      false, null ],
-    ['G', 'flase', true,  null ],
-    ['H', 'FALSE', true,  null ],
+    // Each number is an input. Builds B and C use the two outputs for input 2.
+    // Number, raw input, old cast, expected decision under our strict policy.
+    ['1', '0',     false, false],
+    ['2', 'false', true,  false],
+    ['3', 'true',  true,  true ],
+    ['4', '1',     true,  true ],
+    ['5', false,   false, null ],
+    ['6', '',      false, null ],
+    ['7', 'flase', true,  null ],
+    ['8', 'FALSE', true,  null ],
 ];
 
 foreach ($cases as [$label, $raw, $oldExpected, $expected]) {
@@ -40,7 +41,7 @@ foreach ($cases as [$label, $raw, $oldExpected, $expected]) {
         throw new RuntimeException("Unexpected decision for case $label");
     }
     $input = $raw === false ? '(missing)' : var_export($raw, true);
-    printf("%s  %s\n   cast   %s\n   strict %s\n", $label, $input,
+    printf("Input %s  %s\n   cast   %s\n   strict %s\n", $label, $input,
         markup($old), $new === null ? 'STOP' : markup($new));
 }
 echo "8 cases passed. Check the final page and HTTP headers separately.\n";
