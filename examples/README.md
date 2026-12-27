@@ -2,6 +2,8 @@
 
 [Watch the 79-second walkthrough](https://youtu.be/NMXeqBnc9X8) · [Open the free template](https://devworkroom.com/bug-report/?utm_source=resource&utm_medium=github&utm_campaign=upload_lesson)
 
+[Testing something else? Choose a test by symptom.](#choose-a-test-by-symptom)
+
 Suppose your form promises a 10 MB limit. A customer says the upload failed. Which detail would you ask for first?
 
 Try **two file sizes** in an authorised test environment. Keep the browser, account and file type the same. Use dummy files and reset the form between attempts.
@@ -26,5 +28,47 @@ If your team collects logs every release, [compare DevWorkroom subscriptions](ht
 3. Check that the three steps remain in order and the sample email is replaced with `[REDACTED EMAIL]`. Review the rest of the report before exporting. Automatic filtering can miss private information.
 
 The JSON contains observations. It does not upload files, run a website test or change settings.
+
+## Choose a test by symptom
+
+Open the line that matches your problem. Each exercise uses fictional data and works without an account.
+
+<details>
+<summary><strong>One return added two items to stock</strong></summary>
+
+Match each stock entry to a physical item. Did two teams scan the same jacket, or did two jackets come back on one order?
+
+[Try the two rounds](one-jacket.md). For weekly imports, Data Integrity Sentinel can flag repeated unit references. Your team checks the shelf.
+
+</details>
+
+<details>
+<summary><strong>The form said “Thank you” but nobody assigned a seat</strong></summary>
+
+Before you ask someone to register again, check who received the first alert and when. A second signup could take another seat.
+
+[Follow the signup through two inboxes](workshop-inboxes.md). When this happens after an update, ChangeTrace can help you decide which changes to investigate first using your timeline.
+
+</details>
+
+<details>
+<summary><strong>A saved link opens the right time but hides the date</strong></summary>
+
+Open the old link on a phone. Can you name the day of the class without scrolling? Check again after the notice bar appears.
+
+[Use the handover sheet](jump-link-sheet.md). If you test many pages, Data Integrity Sentinel can flag negative gaps in the measurements you supply.
+
+</details>
+
+<details>
+<summary><strong>The site is live but the page still says noindex</strong></summary>
+
+A setting says `'false'`. Does the template treat it as text or as a boolean? Compare the final HTML and response headers after each change.
+
+[Predict what PHP prints](php-noindex.md). ConfigGuard can compare settings across releases. You still need to check the output when only the code changes.
+
+</details>
+
+The examples are free. Running the tools requires a DevWorkroom subscription.
 
 [Desktop downloads and support](../README.md)
