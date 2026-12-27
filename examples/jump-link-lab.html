@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which day did the old link open? A handover exercise by DevWorkroom</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#162b35;background:#f7f4ec;font:17px/1.45 system-ui,sans-serif}
+main{width:min(970px,94%);margin:auto;padding:28px 0}.k{letter-spacing:.14em;font-weight:800;font-size:.76rem;color:#8d3821}
+h1{font:700 clamp(32px,4vw,53px)/1.06 Georgia,serif;letter-spacing:-.032em;margin:12px 0 18px;max-width:840px;text-wrap:balance}
+h2,p{margin:0 0 14px}h2{font-size:22px}a{color:#005446;text-underline-offset:.16em}
+section{margin:24px 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(292px,376px);gap:28px;align-items:center}
+fieldset{margin:0 0 14px;padding:10px 13px 14px;border:1px solid #a4afa5;border-radius:15px}legend{font-weight:700}
+label{display:inline-flex;align-items:center;cursor:pointer;margin:2px 8px 2px 0;gap:7px;padding:5px 9px 5px 3px;border-radius:9px}
+input{height:20px;width:20px;accent-color:#0a655a}label:has(:checked){background:#d1ede0}
+nav{display:flex;gap:10px;flex-wrap:wrap}nav a{background:#0a554a;color:#fff;padding:11px 16px;border-radius:12px;text-decoration:none;font-weight:740}
+nav a+a{background:#e0e7df;color:#162b35}a:focus-visible,input:focus-visible,summary:focus-visible,div:focus-visible{outline:3px solid #af3027;outline-offset:3px}
+.case{border:8px solid #172c35;border-radius:24px;background:#fff;overflow:hidden;box-shadow:0 9px 0 #dbd9cf}
+.panel{overflow-y:auto;height:348px;scrollbar-width:thin;--bar:56px;--target:68px;overflow-anchor:none;overscroll-behavior:contain}
+main:has(#with:checked) .panel{--bar:108px}
+main:has(#fixed:checked) .panel{--target:calc(var(--bar) + 12px)}
+.stick{position:sticky;top:0;z-index:1;background:#faf7ed;color:#162b35}
+.brand,.notice{display:flex;align-items:center;justify-content:space-between;height:56px;padding:0 16px}
+.brand{font:700 23px/1.05 Georgia,serif;background:#203c46;color:white}
+.brand span{font:700 12px system-ui;letter-spacing:.14em;color:#ffd790}
+.notice{height:52px;font-size:15px;background:#ffdb99;color:#532414;font-weight:760}
+main:has(#without:checked) .notice{display:none}
+.block{min-height:365px;padding:0 18px 20px}.block h3{height:36px;font:700 25px/36px Georgia,serif;letter-spacing:-.04em;margin:0;scroll-margin-top:var(--target)}
+#start{height:74px;padding:13px 18px 0;scroll-margin-top:110px;font-size:15px;color:#52646b}#start span{font-weight:bold}
+.when{padding-top:12px;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.when strong{font-size:1.4rem}.when span{background:#f2e4d3;border-radius:4px;padding:4px 8px;font-weight:700;font-size:14px}
+ul{padding-left:1.25em}li{margin:.4em 0}summary{font-weight:750;color:#0a554a;cursor:pointer;padding:.65em 0}
+details{border-top:1px solid #bfcbc4}footer{margin:25px 0 8px;color:#495c65;font-size:14px}
+.detail{font-size:15px;margin-top:13px;color:#465961}
+@media(max-width:730px){section{display:flex;flex-direction:column;gap:17px;align-items:stretch}.case{width:min(100%,376px);margin:auto}main{padding:14px 0}h1{font-size:31px}label{font-size:15px}nav a{font-size:15px;padding:12px}.panel{height:308px}}
+@media print{body{background:white}nav,.case,fieldset{display:none}section{display:block}}
+</style>
+<main>
+<div class="k">HANDOVER PRACTICE &nbsp; / &nbsp; FICTIONAL STUDIO</div>
+<h1>Both pottery classes start at 11. Which day did the old link open?</h1>
+<p>Try the saved link without scrolling the class list yourself. Can you read the day above the time?</p>
+<section>
+<div>
+<fieldset><legend>1. Choose a build</legend>
+<label><input type="radio" id="old" name="build" checked>Original</label>
+<label><input type="radio" id="fixed" name="build">Updated</label>
+</fieldset>
+<fieldset><legend>2. Show the notice</legend>
+<label><input type="radio" id="with" name="notice" checked>On</label>
+<label><input type="radio" id="without" name="notice">Off</label>
+</fieldset>
+<nav aria-label="Practice actions"><a href="#workshop-b">Use the saved link</a><a href="#start">Back to top</a></nav>
+<p class="detail">Between tries, go back to the top. Change one setting, then use the saved link again.</p>
+</div>
+<div class="case">
+<div class="panel" tabindex="0" role="region" aria-label="Fictional class list">
+<div class="stick"><div class="brand">Little Kiln <span>WORKSHOPS</span></div><div class="notice">Studio entrance now on Oak Lane</div></div>
+<div id="start"><span>Wheel basics</span> &nbsp; / &nbsp; June 2027</div>
+<div class="block"><h3>Saturday 12 June</h3><div class="when"><strong>11:00 am</strong><span>90 min</span></div>
+<p class="detail">Learn how to centre clay and throw a small bowl. Aprons and materials provided.</p></div>
+<div class="block"><h3 id="workshop-b">Sunday 13 June</h3><div class="when"><strong>11:00 am</strong><span>90 min</span></div>
+<p class="detail">Learn how to centre clay and throw a small bowl. Aprons and materials provided.</p></div>
+</div>
+</div>
+</section>
+<details><summary>Reveal the destination and compare the builds</summary>
+<p>The link leads to <strong>Sunday 13 June at 11 am</strong>. With the notice on, the original layout hides the day behind the header. The updated layout leaves room for both bars. With the notice off, both builds should show Sunday.</p>
+<p>The calendar is fictional. No bookings or payments are possible. The covered heading remains in the document, so a screen reader may announce it even when it is visually obscured. Record each observation separately.</p></details>
+<details><summary>Use the check on your own redesign</summary>
+<ul><li>Start from a public link you actually distributed. Remove any private information.</li><li>Choose a heading that distinguishes two similar offers. Agree what must be visible before scrolling.</li><li>Repeat with the notice on and off in both builds. Note the browser, width, heading and first readable line. Record a missing section separately.</li><li>Give the named owner the exact failing combination and retest it before sign-off.</li></ul>
+</details>
+<footer>DevWorkroom &nbsp;·&nbsp; Offline exercise. Use a current browser with CSS support for :has(). No network requests or data collection.</footer>
+</main>
+</html>

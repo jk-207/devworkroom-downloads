@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="512" viewBox="0 0 920 512" role="img" aria-labelledby="ttl des">
+  <title id="ttl">The same saved link, before and after the header fix</title>
+  <desc id="des">In the original layout the notice obscures the day. In the updated layout Sunday 13 June is visible above 11 am.</desc>
+  <rect width="920" height="512" rx="24" fill="#f7f4ec"/>
+  <g font-family="Arial,Helvetica,sans-serif" font-weight="bold" fill="#162b35">
+    <text x="40" y="59" font-size="32">Original</text>
+    <text x="484" y="59" font-size="32">Updated</text>
+    <g transform="translate(36,87)">
+      <rect y="7" width="404" height="302" rx="17" fill="#dad9ce"/>
+      <rect width="404" height="302" rx="17" fill="#fff"/>
+      <path d="M0 18Q0 0 18 0H386Q404 0 404 18V74H0Z" fill="#203c46"/>
+      <text x="21" y="49" font-family="Georgia,serif" fill="#fff" font-size="36">Little Kiln</text>
+      <rect y="74" width="404" height="59" fill="#ffdb99"/>
+      <text x="21" y="112" font-size="22" fill="#532414">Studio entrance now on Oak Lane</text>
+      <text x="21" y="185" font-size="39">11:00 am</text>
+      <text x="21" y="231" font-size="29" font-weight="normal">90 min</text>
+      <path d="M21 265H330" stroke="#e5e7e8" stroke-width="10" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(480,87)">
+      <rect y="7" width="404" height="302" rx="17" fill="#dad9ce"/>
+      <rect width="404" height="302" rx="17" fill="#fff"/>
+      <path d="M0 18Q0 0 18 0H386Q404 0 404 18V74H0Z" fill="#203c46"/>
+      <text x="21" y="49" font-family="Georgia,serif" fill="#fff" font-size="36">Little Kiln</text>
+      <rect y="74" width="404" height="59" fill="#ffdb99"/>
+      <text x="21" y="112" font-size="22" fill="#532414">Studio entrance now on Oak Lane</text>
+      <rect x="16" y="147" width="307" height="46" rx="6" fill="#c1f1d9"/>
+      <text x="21" y="181" font-size="36" font-family="Georgia,serif">Sunday 13 June</text>
+      <text x="21" y="235" font-size="39">11:00 am</text>
+      <text x="21" y="278" font-size="29" font-weight="normal">90 min</text>
+    </g>
+    <path d="M48 437L72 461M72 437L48 461" stroke="#9e371e" stroke-width="8" stroke-linecap="round"/>
+    <text x="95" y="462" font-size="34" fill="#8d3821">Day hidden</text>
+    <path d="M491 450L502 462L524 436" stroke="#0a655a" stroke-width="8" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="543" y="462" font-size="34" fill="#0a554a">Day visible</text>
+  </g>
+</svg>
