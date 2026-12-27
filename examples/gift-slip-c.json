@@ -1,0 +1,33 @@
+{
+  "format": "bug-capsule",
+  "schema": 1,
+  "title": "Gift slip after changing the note length",
+  "environment": {
+    "platform": "web",
+    "os": "Fictional packing bench",
+    "appVersion": "C"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "action": "Open the fictional gift order for a $36 garden set. Select the gift slip."
+    },
+    {
+      "number": 2,
+      "action": "Preview the two-line note To Jo / From Kit. Check the price and both lines."
+    },
+    {
+      "number": 3,
+      "action": "Insert For your new garden on its own line between the two lines."
+    },
+    {
+      "number": 4,
+      "action": "Open a fresh preview. Check for a price and compare the final line with the order."
+    }
+  ],
+  "expected": "Neither preview shows a price. Both show the complete note ending in From Kit.",
+  "actual": "The two-line preview hides the price and ends with From Kit. The three-line preview hides the price and ends with From Kit.",
+  "logs": [
+    "preview=C operator=[REDACTED EMAIL]"
+  ]
+}
