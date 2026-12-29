@@ -1,0 +1,71 @@
+{
+  "tables": {
+    "approved": [
+      {
+        "assignment": "17|member"
+      },
+      {
+        "assignment": "17|desk-10"
+      },
+      {
+        "assignment": "21|member"
+      },
+      {
+        "assignment": "38|tour-11"
+      }
+    ],
+    "moved": [
+      {
+        "assignment": "38|tour-11"
+      },
+      {
+        "assignment": "21|member"
+      },
+      {
+        "assignment": "17|member"
+      },
+      {
+        "assignment": "17|desk-10"
+      },
+      {
+        "assignment": "17|desk-10"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "type": "required",
+      "table": "approved",
+      "field": "assignment"
+    },
+    {
+      "type": "unique",
+      "table": "approved",
+      "field": "assignment"
+    },
+    {
+      "type": "reference",
+      "table": "approved",
+      "field": "assignment",
+      "targetTable": "moved",
+      "targetField": "assignment"
+    },
+    {
+      "type": "required",
+      "table": "moved",
+      "field": "assignment"
+    },
+    {
+      "type": "unique",
+      "table": "moved",
+      "field": "assignment"
+    },
+    {
+      "type": "reference",
+      "table": "moved",
+      "field": "assignment",
+      "targetTable": "approved",
+      "targetField": "assignment"
+    }
+  ]
+}

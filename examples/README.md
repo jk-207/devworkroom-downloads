@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>The volunteer count matches, but someone else gets the shift</strong></summary>
+
+[Check the museum roster](two-roles/). Choose the problem you see and practise checking a missing, reassigned or repeated shift.
+
+</details>
+
+<details>
 <summary><strong>A meeting reminder is an hour early in Vancouver</strong></summary>
 
 [Compare the two clocks](two-pacific/). Run the same four checks in a browser and on a server, then see which time to put in the reminder.
