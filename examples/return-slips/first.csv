@@ -1,0 +1,4 @@
+trip,item,sent,clean,damaged,unexplained
+11,towel,20,17,1,2
+12,towel,20,22,0,-2
+13,sheet,10,10,0,0

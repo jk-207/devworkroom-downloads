@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>All 50 pieces of laundry came back, yet two trips look wrong</strong></summary>
+
+[Try the hotel laundry exercise](return-slips/). Fold the printed answer under or open the three slips on a phone. Decide which receipts need a second look.
+
+</details>
+
+<details>
 <summary><strong>The volunteer count matches, but someone else gets the shift</strong></summary>
 
 [Check the museum roster](two-roles/). Choose the problem you see and practise checking a missing, reassigned or repeated shift.
