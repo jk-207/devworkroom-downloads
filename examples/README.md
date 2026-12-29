@@ -52,6 +52,15 @@ Before you ask someone to register again, check who received the first alert and
 </details>
 
 <details>
+<summary><strong>Pickup works but the shopper can't get a delivery price</strong></summary>
+
+An update went out two minutes before checkout failed. Would undoing it help? Try a one-minute handover with a teammate.
+
+Choose [shop support](pass-the-ticket/support.md) or [the person on call](pass-the-ticket/on-call.md). Each has one clue the other needs. [Play the full case solo](pass-the-ticket/).
+
+</details>
+
+<details>
 <summary><strong>A pop-up disappears but the shop won’t scroll</strong></summary>
 
 A shopper closes a notice. The next product is still out of reach. Try the same swipe with reduced motion on.
