@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A meeting reminder is an hour early in Vancouver</strong></summary>
+
+[Compare the two clocks](two-pacific/). Run the same four checks in a browser and on a server, then see which time to put in the reminder.
+
+</details>
+
+<details>
 <summary><strong>A yarn kit is missing the dye lot needed for a repeat order</strong></summary>
 
 [Print four yarn keepers](yarn-keepers/) for your project bags. Try a three-kit packing check and see why two identical dye lots can be fine.

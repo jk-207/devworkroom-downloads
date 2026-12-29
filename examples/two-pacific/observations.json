@@ -1,0 +1,23 @@
+{
+  "title": "Vancouver time differs by one hour on 4 November 2026",
+  "environment": {
+    "platform": "JavaScript",
+    "os": "macOS",
+    "browser": "Chrome 159.0.8154.113",
+    "appVersion": "Node.js v26.5.1",
+    "build": "Node tz 2026a, ICU 78.3"
+  },
+  "steps": [
+    "Use the same Intl.DateTimeFormat options in both runtimes. Set the locale to en-GB and hourCycle to h23. Display two digits each for hours and minutes.",
+    "Format 2026-10-28T16:00:00Z in America/Vancouver and America/Los_Angeles.",
+    "Repeat with 2026-11-04T16:00:00Z. Keep both zone names unchanged."
+  ],
+  "expected": "Vancouver and Seattle both show 09:00 on 28 October. On 4 November Vancouver shows 09:00 and Seattle shows 08:00.",
+  "actual": "Both agree in October. For Vancouver on 4 November, Chrome shows 09:00 and this Node build shows 08:00. Both show 08:00 in Seattle.",
+  "logs": [
+    "2026-10-28T16:00:00Z | America/Vancouver | Node 09:00 | Chrome 09:00",
+    "2026-10-28T16:00:00Z | America/Los_Angeles | Node 09:00 | Chrome 09:00",
+    "2026-11-04T16:00:00Z | America/Vancouver | Node 08:00 | Chrome 09:00",
+    "2026-11-04T16:00:00Z | America/Los_Angeles | Node 08:00 | Chrome 08:00"
+  ]
+}
