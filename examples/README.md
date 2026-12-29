@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>Booking errors fell by half but both roles had more trouble</strong></summary>
+
+[Would you sign off?](room-mix/) Compare the two roles, then change who makes the bookings. Includes a one-slide answer and an offline exercise.
+
+</details>
+
+<details>
 <summary><strong>A planner reminder disappears on the weekly page</strong></summary>
 
 [Try the January 2027 planner](january-planner/). Test one typed reminder across a month, a week and a day, then change the next date to check that they stay separate.

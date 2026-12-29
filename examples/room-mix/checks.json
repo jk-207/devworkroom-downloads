@@ -1,0 +1,172 @@
+[
+  {
+    "input": {
+      "release": "Fictional room booking app • A to B",
+      "baseline": {
+        "environment": "demo",
+        "start": "2026-12-01T00:00:00Z",
+        "end": "2026-12-08T00:00:00Z",
+        "metrics": [
+          {
+            "name": "All moves",
+            "total": 10000,
+            "failures": 1000
+          },
+          {
+            "name": "Organiser",
+            "total": 1000,
+            "failures": 10
+          },
+          {
+            "name": "Delegate",
+            "total": 9000,
+            "failures": 990
+          }
+        ]
+      },
+      "current": {
+        "environment": "demo",
+        "start": "2026-12-08T00:00:00Z",
+        "end": "2026-12-15T00:00:00Z",
+        "metrics": [
+          {
+            "name": "All moves",
+            "total": 10000,
+            "failures": 500
+          },
+          {
+            "name": "Organiser",
+            "total": 9000,
+            "failures": 270
+          },
+          {
+            "name": "Delegate",
+            "total": 1000,
+            "failures": 230
+          }
+        ]
+      },
+      "minimumIncreasePoints": 1
+    },
+    "findings": [
+      {
+        "id": "F001",
+        "severity": "info",
+        "title": "All moves",
+        "detail": "No clear deterioration under this screening rule. This does not establish equivalence or rule out a regression.",
+        "evidence": [
+          "Baseline: 1000/10000 (10.00%).",
+          "Current: 500/10000 (5.00%).",
+          "Change: -5.00 percentage points."
+        ]
+      },
+      {
+        "id": "F002",
+        "severity": "warning",
+        "title": "Organiser worsened",
+        "detail": "Observed failure-rate increase exceeds the selected threshold and the two approximate 95% intervals do not overlap. Investigate other changes and traffic differences.",
+        "evidence": [
+          "Baseline: 10/1000 (1.00%).",
+          "Current: 270/9000 (3.00%).",
+          "Change: 2.00 percentage points."
+        ]
+      },
+      {
+        "id": "F003",
+        "severity": "warning",
+        "title": "Delegate worsened",
+        "detail": "Observed failure-rate increase exceeds the selected threshold and the two approximate 95% intervals do not overlap. Investigate other changes and traffic differences.",
+        "evidence": [
+          "Baseline: 990/9000 (11.00%).",
+          "Current: 230/1000 (23.00%).",
+          "Change: 12.00 percentage points."
+        ]
+      }
+    ]
+  },
+  {
+    "input": {
+      "release": "Fictional room booking app • B to C",
+      "baseline": {
+        "environment": "demo",
+        "start": "2026-12-08T00:00:00Z",
+        "end": "2026-12-15T00:00:00Z",
+        "metrics": [
+          {
+            "name": "All moves",
+            "total": 10000,
+            "failures": 500
+          },
+          {
+            "name": "Organiser",
+            "total": 9000,
+            "failures": 270
+          },
+          {
+            "name": "Delegate",
+            "total": 1000,
+            "failures": 230
+          }
+        ]
+      },
+      "current": {
+        "environment": "demo",
+        "start": "2026-12-15T00:00:00Z",
+        "end": "2026-12-22T00:00:00Z",
+        "metrics": [
+          {
+            "name": "All moves",
+            "total": 10000,
+            "failures": 200
+          },
+          {
+            "name": "Organiser",
+            "total": 9000,
+            "failures": 90
+          },
+          {
+            "name": "Delegate",
+            "total": 1000,
+            "failures": 110
+          }
+        ]
+      },
+      "minimumIncreasePoints": 1
+    },
+    "findings": [
+      {
+        "id": "F001",
+        "severity": "info",
+        "title": "All moves",
+        "detail": "No clear deterioration under this screening rule. This does not establish equivalence or rule out a regression.",
+        "evidence": [
+          "Baseline: 500/10000 (5.00%).",
+          "Current: 200/10000 (2.00%).",
+          "Change: -3.00 percentage points."
+        ]
+      },
+      {
+        "id": "F002",
+        "severity": "info",
+        "title": "Organiser",
+        "detail": "No clear deterioration under this screening rule. This does not establish equivalence or rule out a regression.",
+        "evidence": [
+          "Baseline: 270/9000 (3.00%).",
+          "Current: 90/9000 (1.00%).",
+          "Change: -2.00 percentage points."
+        ]
+      },
+      {
+        "id": "F003",
+        "severity": "info",
+        "title": "Delegate",
+        "detail": "No clear deterioration under this screening rule. This does not establish equivalence or rule out a regression.",
+        "evidence": [
+          "Baseline: 230/1000 (23.00%).",
+          "Current: 110/1000 (11.00%).",
+          "Change: -12.00 percentage points."
+        ]
+      }
+    ]
+  }
+]
