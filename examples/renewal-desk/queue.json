@@ -1,0 +1,38 @@
+{
+  "tables": {
+    "queue": [
+      {
+        "agreement": "S18",
+        "daysLeft": 375
+      },
+      {
+        "agreement": "W05",
+        "daysLeft": 24
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "queue",
+      "field": "agreement",
+      "type": "required"
+    },
+    {
+      "table": "queue",
+      "field": "agreement",
+      "type": "unique"
+    },
+    {
+      "table": "queue",
+      "field": "daysLeft",
+      "type": "required"
+    },
+    {
+      "table": "queue",
+      "field": "daysLeft",
+      "type": "range",
+      "min": 0,
+      "max": 30
+    }
+  ]
+}

@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A renewal reminder is queued for a contract that just renewed</strong></summary>
+
+One owner has two service agreements. A last-minute renewal changes the list. [Make two decisions at the service desk](renewal-desk/) and print the checklist for your next run.
+
+</details>
+
+<details>
 <summary><strong>A discount raises the final price</strong></summary>
 
 A €5 code makes a €78 basket cost €81. What changes when the basket starts at €80?
