@@ -1,0 +1,43 @@
+{
+  "tables": {
+    "batch": [
+      {
+        "tag": "K01",
+        "shade": "018",
+        "lot": "31"
+      },
+      {
+        "tag": "K02",
+        "shade": "018",
+        "lot": ""
+      },
+      {
+        "tag": "K03",
+        "shade": "018",
+        "lot": "31"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "type": "required",
+      "field": "tag",
+      "table": "batch"
+    },
+    {
+      "type": "unique",
+      "field": "tag",
+      "table": "batch"
+    },
+    {
+      "type": "required",
+      "field": "shade",
+      "table": "batch"
+    },
+    {
+      "type": "required",
+      "field": "lot",
+      "table": "batch"
+    }
+  ]
+}

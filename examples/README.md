@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A yarn kit is missing the dye lot needed for a repeat order</strong></summary>
+
+[Print four yarn keepers](yarn-keepers/) for your project bags. Try a three-kit packing check and see why two identical dye lots can be fine.
+
+</details>
+
+<details>
 <summary><strong>A renewal reminder is queued for a contract that just renewed</strong></summary>
 
 One owner has two service agreements. A last-minute renewal changes the list. [Make two decisions at the service desk](renewal-desk/) and print the checklist for your next run.
