@@ -52,6 +52,15 @@ Before you ask someone to register again, check who received the first alert and
 </details>
 
 <details>
+<summary><strong>A pop-up disappears but the shop won’t scroll</strong></summary>
+
+A shopper closes a notice. The next product is still out of reach. Try the same swipe with reduced motion on.
+
+[Compare the two swipes](fade-out/). The still image, short recording and two sample reports show what changed.
+
+</details>
+
+<details>
 <summary><strong>A saved link opens the right time but hides the date</strong></summary>
 
 Open the old link on a phone. Can you name the day of the class without scrolling? Check again after the notice bar appears.

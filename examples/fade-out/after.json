@@ -1,0 +1,27 @@
+{
+  "format": "bug-capsule",
+  "schema": 1,
+  "title": "Tea shelf stops scrolling after the tasting notice closes",
+  "environment": {
+    "platform": "Web",
+    "browser": "Chrome touch emulation at 268 by 382 CSS pixels",
+    "build": "Revised"
+  },
+  "steps": [
+    {
+      "number": 1,
+      "action": "Enable reduced motion. Open the tea shelf at the top with the notice showing."
+    },
+    {
+      "number": 2,
+      "action": "Tap Close. Wait until the notice is no longer visible."
+    },
+    {
+      "number": 3,
+      "action": "Swipe up once from the lower half of the page. Check whether Garden mint comes into view."
+    }
+  ],
+  "expected": "The page should scroll and show the Garden mint heading.",
+  "actual": "The page moved 225 px. Garden mint came into view.",
+  "logs": []
+}
