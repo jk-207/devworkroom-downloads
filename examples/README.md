@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>Two teams get thanked for the wrong gifts</strong></summary>
+
+[Check the thank-you queue](thank-you-swap/). Find the two wrong notes. See why five different lists pass every team and gift count.
+
+</details>
+
+<details>
 <summary><strong>A booking for one seat produces two tickets</strong></summary>
 
 [Play Five Tests Left](five-tests-left/). Find the two settings behind a duplicate ticket. Try a solo game or print the cards for a partner, then see whether your partner can repeat the result.

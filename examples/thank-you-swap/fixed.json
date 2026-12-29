@@ -1,0 +1,68 @@
+{
+  "tables": {
+    "agreed": [
+      {
+        "pair": "17/Moss"
+      },
+      {
+        "pair": "17/Fern"
+      },
+      {
+        "pair": "18/Moss"
+      },
+      {
+        "pair": "19/Ivy"
+      }
+    ],
+    "queue": [
+      {
+        "pair": "19/Ivy"
+      },
+      {
+        "pair": "18/Moss"
+      },
+      {
+        "pair": "17/Fern"
+      },
+      {
+        "pair": "17/Moss"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "agreed",
+      "field": "pair",
+      "type": "required"
+    },
+    {
+      "table": "agreed",
+      "field": "pair",
+      "type": "unique"
+    },
+    {
+      "table": "agreed",
+      "field": "pair",
+      "type": "reference",
+      "targetTable": "queue",
+      "targetField": "pair"
+    },
+    {
+      "table": "queue",
+      "field": "pair",
+      "type": "required"
+    },
+    {
+      "table": "queue",
+      "field": "pair",
+      "type": "unique"
+    },
+    {
+      "table": "queue",
+      "field": "pair",
+      "type": "reference",
+      "targetTable": "agreed",
+      "targetField": "pair"
+    }
+  ]
+}
