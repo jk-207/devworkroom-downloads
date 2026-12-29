@@ -1,0 +1,28 @@
+EPISODE HANDOFF                                      DevWorkroom
+Duplicate this sheet for each export. Keep client files local.
+
+Episode ______________________    Owner ________________________
+Final file ___________________    Export date __________________
+Chapter list revision ________    Listening app _________________
+Is the insert part of the audio file or added at playback? _______
+
+Choose a cue before the edit and two after it. Use the start of
+a distinctive word or sound. Count seconds from the same origin.
+
+                        Before       After 1      After 2
+Chapter name            __________   __________   __________
+Expected cue            __________   __________   __________
+Listed start (sec)      __________   __________   __________
+Final file cue (sec)    __________   __________   __________
+Listed minus final      __________   __________   __________
+Player heard (sec)      __________   __________   __________
+
+If a listed time differs from the approved file, check the edit,
+revise the list as needed, then check every chapter in the export.
+If only the player differs, inspect the feed, player and serving
+settings before changing a list that agrees with the final file.
+A spot check cannot verify the whole episode.
+
+Retest date __________   Checked by __________   Version _______
+File checked [ ]     Episode page checked [ ]    Player checked [ ]
+Action and owner ________________________________________________

@@ -1,0 +1,58 @@
+{
+  "tables": {
+    "cues": [
+      {
+        "chapter": "opening",
+        "listed_seconds": 1,
+        "master_seconds": 1,
+        "offset_seconds": 0
+      },
+      {
+        "chapter": "interview",
+        "listed_seconds": 6,
+        "master_seconds": 10,
+        "offset_seconds": -4
+      },
+      {
+        "chapter": "verdict",
+        "listed_seconds": 10,
+        "master_seconds": 14,
+        "offset_seconds": -4
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "cues",
+      "field": "chapter",
+      "type": "unique"
+    },
+    {
+      "table": "cues",
+      "field": "chapter",
+      "type": "required"
+    },
+    {
+      "table": "cues",
+      "field": "listed_seconds",
+      "type": "required"
+    },
+    {
+      "table": "cues",
+      "field": "master_seconds",
+      "type": "required"
+    },
+    {
+      "table": "cues",
+      "field": "offset_seconds",
+      "type": "required"
+    },
+    {
+      "table": "cues",
+      "field": "offset_seconds",
+      "type": "range",
+      "min": 0,
+      "max": 0
+    }
+  ]
+}

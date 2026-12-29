@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A podcast chapter link plays the wrong segment after an edit</strong></summary>
+
+[Hear both cuts at the ten-second mark](chapter-clock/). Try two practice recordings and label tracks. Copy the handoff sheet to check a real export against a player.
+
+</details>
+
+<details>
 <summary><strong>Enter opens the size guide but tapping it opens Help</strong></summary>
 
 [Reveal the invisible overlap](tap-target/). Compare touch and keyboard results on a fictional shoe card, then retest both buttons. Includes a free offline demo and three settings snapshots.
