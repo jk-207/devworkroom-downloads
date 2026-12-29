@@ -34,6 +34,15 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A discount raises the final price</strong></summary>
+
+A €5 code makes a €78 basket cost €81. What changes when the basket starts at €80?
+
+[Check the delivery quote and the real saving](delivery-gap/). See why correcting the message can still leave the shopper paying more.
+
+</details>
+
+<details>
 <summary><strong>One return added two items to stock</strong></summary>
 
 Match each stock entry to a physical item. Did two teams scan the same jacket, or did two jackets come back on one order?
