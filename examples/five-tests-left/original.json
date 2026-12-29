@@ -1,0 +1,21 @@
+{
+  "title": "A guest receives two tickets for one seat when a code is applied",
+  "environment": {
+    "platform": "Fictional box office",
+    "appVersion": "Paper edition 1",
+    "build": "Practice 06"
+  },
+  "steps": [
+    "Start a fresh guest booking on the phone layout.",
+    "Select seat A07 once.",
+    "Apply the sample code STAGE and confirm the seat once.",
+    "Count the tickets. Repeat without the code in a fresh booking, then restore the code in a third fresh booking."
+  ],
+  "expected": "One ticket for seat A07 on each booking.",
+  "actual": "With code, without code, with code again. The three bookings produced two tickets, one ticket and two tickets respectively.",
+  "logs": [
+    "B guest phone code=on tickets=2 demo=guest@example.invalid",
+    "A guest phone code=off tickets=1",
+    "B guest phone code=on tickets=2"
+  ]
+}

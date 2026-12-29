@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A booking for one seat produces two tickets</strong></summary>
+
+[Play Five Tests Left](five-tests-left/). Find the two settings behind a duplicate ticket. Try a solo game or print the cards for a partner, then see whether your partner can repeat the result.
+
+</details>
+
+<details>
 <summary><strong>A podcast chapter link plays the wrong segment after an edit</strong></summary>
 
 [Hear both cuts at the ten-second mark](chapter-clock/). Try two practice recordings and label tracks. Copy the handoff sheet to check a real export against a player.
