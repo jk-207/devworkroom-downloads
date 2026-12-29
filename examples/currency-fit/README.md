@@ -2,12 +2,23 @@
 
 An invoice field shows **AUD 25.00**. Its value is still **125.00**. The first digit is behind the currency code.
 
-![A fictional invoice in Chrome. AUD covers the first digit when the prefix has a fixed space. Giving AUD its own column makes all six characters of 125.00 visible.](comparison.png)
+![In a fictional invoice, AUD covers the first digit when the prefix has a fixed space. Giving AUD its own column makes 125.00 visible.](comparison.png)
 
-## Try it in 30 seconds
+<details>
+<summary><strong>What if we switch AUD to $?</strong> Reveal the result</summary>
 
-1. [Download the offline exercise](try-it.html?raw=1) and open the saved HTML file in your browser. If GitHub shows code, choose **Download raw file**. The exercise works without scripts, an account or a network connection.
-2. Select **$**. Both rows show the same number. Switch back to **AUD**. Only the top row loses a digit.
+The dollar sign fits in both layouts. Testing with just one symbol would have missed the problem.
+
+![The same two fields after changing only AUD to a dollar sign. Both show 125.00.](dollar.png)
+
+</details>
+
+## Try it offline
+
+On a computer, open the [exercise source](https://raw.githubusercontent.com/jk-207/devworkroom-downloads/main/examples/currency-fit/try-it.html). Use **Save As** to save the text as `try-it.html` with no `.txt` extension. Open the saved file in your browser. The exercise works without scripts, an account or a network connection.
+
+1. Select **$**. Both rows show the same number.
+2. Switch back to **AUD**. Only the top row loses a digit.
 3. Focus the top amount and select all its text. Copy it into a plain text editor. Does the copied number match what you saw?
 
 ## What changed?
