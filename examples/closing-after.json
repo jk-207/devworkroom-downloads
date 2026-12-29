@@ -1,0 +1,62 @@
+{
+  "tables": {
+    "approved": [
+      {
+        "slot": "West | 2026-12-31 | 14:00"
+      },
+      {
+        "slot": "East | 2026-12-31 | 17:00"
+      }
+    ],
+    "observed": [
+      {
+        "source": "Business listing",
+        "slot": "West | 2026-12-31 | 14:00"
+      },
+      {
+        "source": "Contact page",
+        "slot": "West | 2026-12-31 | 14:00"
+      },
+      {
+        "source": "Pickup page",
+        "slot": "West | 2026-12-31 | 14:00"
+      },
+      {
+        "source": "Business listing",
+        "slot": "East | 2026-12-31 | 17:00"
+      },
+      {
+        "source": "Contact page",
+        "slot": "East | 2026-12-31 | 17:00"
+      },
+      {
+        "source": "Pickup page",
+        "slot": "East | 2026-12-31 | 17:00"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "table": "approved",
+      "field": "slot",
+      "type": "required"
+    },
+    {
+      "table": "approved",
+      "field": "slot",
+      "type": "unique"
+    },
+    {
+      "table": "observed",
+      "field": "slot",
+      "type": "required"
+    },
+    {
+      "table": "observed",
+      "field": "slot",
+      "type": "reference",
+      "targetTable": "approved",
+      "targetField": "slot"
+    }
+  ]
+}

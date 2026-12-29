@@ -4,9 +4,26 @@ Official desktop downloads and practical testing examples for people shipping ap
 
 **[Download for Mac or Windows](https://devworkroom.com/?utm_source=github&utm_medium=readme#downloads)** · [See App Breaker](https://devworkroom.com/app-breaker/?utm_source=github&utm_medium=readme) · [Compare plans](https://devworkroom.com/account/?utm_source=github&utm_medium=readme#pricing)
 
-**A customer ordered blue. Why does the cart say red?** [Try the two-person shop test](examples/cart-switch.md) with a teammate. The illustrated exercise includes a 20-second clip, hidden answers and a sample report file.
+## What do you need to check?
 
-**Running a small support queue?** [Try the seven-ticket triage exercise](examples/weekly-triage.md) and copy the questions into your next release review.
+- **A 4 pm pickup when the shop closes at 2?** [Download the free holiday hours check (fillable PDF)](https://github.com/jk-207/devworkroom-downloads/raw/refs/heads/main/examples/closing-time.pdf). Compare the business listing, contact page and pickup page before customers set out.
+- **Ordered blue, but the cart says red?** [Try the two-person cart test](examples/cart-switch.md). A 20-second clip shows the change. Compare your answer with the sample report.
+- **Seven tickets and one developer?** [Choose which issue to investigate first](examples/weekly-triage.md). Copy the questions into your next release review.
+
+<details>
+<summary><strong>Checking holiday hours across several shops? See which row the paid tool flagged.</strong></summary>
+
+Two fictional shops have different closing times on 31 December. West closes at 2 pm. East closes at 5 pm. The West contact page shows 5 pm. Checking for a valid time alone would miss the mistake.
+
+1. Compare the [first check](examples/closing-before.json) with the [retest](examples/closing-after.json). Both files are free to inspect.
+2. In our local **Data Integrity Sentinel** check, row 2 of `observed` failed. The combination `West | 2026-12-31 | 17:00` was missing from the approved list. Changing the time to `14:00` cleared the warning.
+3. For repeat checks, subscribers can import either file with **Advanced JSON / import** and reuse the rules with their own tables. Keep the shop, date and local time together in the `slot` column.
+
+You collect the times and check that every page is listed. The tool checks the rows you supply. It cannot tell whether someone skipped a page or whether the live hours have changed.
+
+[Compare DevWorkroom plans for repeat checks](https://devworkroom.com/?utm_source=github&utm_medium=readme&utm_campaign=closing_time#pricing)
+
+</details>
 
 ## Give a developer a bug they can reproduce
 
