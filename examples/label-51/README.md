@@ -2,6 +2,8 @@
 
 ![At the same zoom, page 50 shows an 80 mm citrus label and page 51 shows a 40 mm label. Both sheets are 100 mm wide.](compare.png)
 
+[Get the 29-second walkthrough (MP4, 0.7 MB)](print-check.mp4?raw=1)
+
 [Open the test batch (PDF)](citrus-test.pdf) · [Open the replacement (PDF)](citrus-replacement.pdf)
 
 **Check the artwork before you approve a print run.** Both files have 52 square pages. A page count and a spot check of the first sheet would miss the problem.
