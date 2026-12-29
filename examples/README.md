@@ -61,6 +61,13 @@ Choose [shop support](pass-the-ticket/support.md) or [the person on call](pass-t
 </details>
 
 <details>
+<summary><strong>The last two labels shrank but the page count is right</strong></summary>
+
+[Compare two 52-page sample batches](label-51/). Look at pages 50 and 51 at the same zoom. Then check the measurements against the approved width. No printer required.
+
+</details>
+
+<details>
 <summary><strong>A pop-up disappears but the shop won’t scroll</strong></summary>
 
 A shopper closes a notice. The next product is still out of reach. Try the same swipe with reduced motion on.
