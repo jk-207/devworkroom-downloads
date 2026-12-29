@@ -1,0 +1,37 @@
+{
+  "tables": {
+    "station": [
+      {
+        "ticket": "41",
+        "route": "preset",
+        "drink": "latte",
+        "flavour": "caramel"
+      },
+      {
+        "ticket": "42",
+        "route": "custom",
+        "drink": "latte",
+        "flavour": "vanilla"
+      }
+    ],
+    "expected": [
+      {
+        "flavour": "vanilla"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "type": "required",
+      "table": "station",
+      "field": "flavour"
+    },
+    {
+      "type": "reference",
+      "table": "station",
+      "field": "flavour",
+      "targetTable": "expected",
+      "targetField": "flavour"
+    }
+  ]
+}

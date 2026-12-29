@@ -1,0 +1,46 @@
+[
+  {
+    "case": "first",
+    "matchingEngines": true,
+    "findings": [
+      {
+        "id": "F001",
+        "severity": "warning",
+        "title": "station.flavour: required",
+        "detail": "1 rows violate the rule. Row numbers refer to this imported snapshot; field values are excluded.",
+        "evidence": [
+          "Row 1"
+        ]
+      }
+    ],
+    "facts": [
+      "3 rows across 2 tables; 2 rules evaluated."
+    ]
+  },
+  {
+    "case": "retest",
+    "matchingEngines": true,
+    "findings": [],
+    "facts": [
+      "3 rows across 2 tables; 2 rules evaluated."
+    ]
+  },
+  {
+    "case": "next-menu",
+    "matchingEngines": true,
+    "findings": [
+      {
+        "id": "F001",
+        "severity": "warning",
+        "title": "station.flavour: reference",
+        "detail": "1 rows violate the rule. Row numbers refer to this imported snapshot; field values are excluded.",
+        "evidence": [
+          "Row 1"
+        ]
+      }
+    ],
+    "facts": [
+      "3 rows across 2 tables; 2 rules evaluated."
+    ]
+  }
+]

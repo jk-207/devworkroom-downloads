@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>Two orders cost the same but one drink loses its flavour</strong></summary>
+
+[Try the two-latte check](vanilla-check/). Use two dummy orders to check a café menu shortcut. Includes a printable shift card and three fictional exports.
+
+</details>
+
+<details>
 <summary><strong>Booking errors fell by half but both roles had more trouble</strong></summary>
 
 [Would you sign off?](room-mix/) Compare the two roles, then change who makes the bookings. Includes a one-slide answer and an offline exercise.
