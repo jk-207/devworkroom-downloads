@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>A planner reminder disappears on the weekly page</strong></summary>
+
+[Try the January 2027 planner](january-planner/). Test one typed reminder across a month, a week and a day, then change the next date to check that they stay separate.
+
+</details>
+
+<details>
 <summary><strong>Two teams get thanked for the wrong gifts</strong></summary>
 
 [Check the thank-you queue](thank-you-swap/). Find the two wrong notes. See why five different lists pass every team and gift count.
