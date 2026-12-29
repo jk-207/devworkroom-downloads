@@ -68,6 +68,13 @@ Choose [shop support](pass-the-ticket/support.md) or [the person on call](pass-t
 </details>
 
 <details>
+<summary><strong>A price looks like 25.00 instead of 125.00</strong></summary>
+
+[Switch the prefix between AUD and $](currency-fit/). Find the missing digit and check what happens when the prefix gets its own space.
+
+</details>
+
+<details>
 <summary><strong>A pop-up disappears but the shop won’t scroll</strong></summary>
 
 A shopper closes a notice. The next product is still out of reach. Try the same swipe with reduced motion on.
