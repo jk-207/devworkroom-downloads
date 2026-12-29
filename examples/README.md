@@ -34,6 +34,13 @@ The JSON contains observations. It does not upload files, run a website test or 
 Open the line that matches your problem. Each exercise uses fictional data and works without an account.
 
 <details>
+<summary><strong>Enter opens the size guide but tapping it opens Help</strong></summary>
+
+[Reveal the invisible overlap](tap-target/). Compare touch and keyboard results on a fictional shoe card, then retest both buttons. Includes a free offline demo and three settings snapshots.
+
+</details>
+
+<details>
 <summary><strong>All 50 pieces of laundry came back, yet two trips look wrong</strong></summary>
 
 [Try the hotel laundry exercise](return-slips/). Fold the printed answer under or open the three slips on a phone. Decide which receipts need a second look.

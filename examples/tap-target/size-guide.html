@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>Which button gets your tap? · DevWorkroom</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#112735;background:#f2f3ee;font:17px/1.48 system-ui,sans-serif}
+main{margin:auto;padding:22px 16px 34px;width:min(100%,32rem)}
+h1{font-size:clamp(1.75rem,7.6vw,2.375rem);letter-spacing:-.045em;line-height:1.03;margin:12px 0}
+h2{font-size:1.24rem;margin:0;letter-spacing:-.03em}
+p{margin:12px 0}
+b,button,strong{font-weight:730}
+.kicker,footer{font-family:ui-monospace,monospace;font-size:.8rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+.kicker:before{content:"";width:19px;height:12px;background:#005644;transform:skewX(-22deg);box-shadow:6px 0 #f2f3ee,10px 0 #005644;margin-right:6px}
+.kicker span{margin-left:auto}
+fieldset{padding:0;border:none;margin:16px 0 10px;min-inline-size:0}
+legend{font-size:.9rem;font-weight:700;margin:0 0 5px;padding:0}
+.chooser{display:flex;gap:6px;flex-wrap:wrap}
+label{display:flex;gap:7px;align-items:center;min-height:46px;cursor:pointer}
+input{width:20px;height:20px;margin:0;accent-color:#005644}
+.chooser label{flex:1;padding:6px 12px;font-weight:650;border:1px solid #65767b;border-radius:9px;background:white}
+.chooser label:has(input:checked){border:2px solid #005644;background:#dbf6e5}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:4px solid #7024be;outline-offset:3px}
+#shop{position:relative;border-radius:18px;background:white;border:1px solid #c6cdc8}
+.brand{font-size:.82rem;letter-spacing:.05em;color:#005644;font-weight:750;text-transform:uppercase}
+.art{margin:9px;padding:14px;position:relative;background:#dfedb1;border-radius:11px}
+.art svg{display:block;width:100%;max-height:133px;margin:0 auto 17px;transform:translateX(-6px)}
+.line{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:.65rem;padding:9px 14px 16px}
+.line p{margin:0;color:#4e5d66;font-size:.9rem}
+button{border:0;cursor:pointer;font:inherit;font-weight:680;-webkit-tap-highlight-color:transparent}
+#size{color:#fff;background:#093d38;border-radius:10px;padding:12px 8px;width:128px;min-height:52px;font-size:1rem;margin-left:auto}
+#help{position:absolute;z-index:2;top:var(--top);right:14px;width:86px;height:var(--hit);padding:0;background:transparent;color:#281608;border-radius:0}
+#help span{display:grid;place-items:center;position:absolute;inset:0 0 auto;height:48px;background:#ffaa65;border-radius:30px;box-shadow:0 0 0 2px white;font-size:1rem}
+#shop.mark #help{background:repeating-linear-gradient(-45deg,#ffc45c50 0 3px,transparent 3px 10px);outline:3px dashed #8a2146;outline-offset:1px}
+#shop.mark #help:focus-visible{outline:4px solid #7024be}
+#out{display:block;margin-top:10px;border-left:5px solid #055342;background:white;border-radius:3px;padding:11px;font-size:1rem;line-height:1.42}
+.more{padding:0 3px;margin:15px 0}
+summary{font-weight:740;cursor:pointer;min-height:48px;padding:10px 0}
+details{border-top:1px solid #bbc4c3}details:last-child{border-bottom:1px solid #bbc4c3}
+footer{font-size:.78rem;margin-top:22px}
+@media(max-width:349px){main{padding:15px 10px}.line{padding:8px 10px 16px}#help{right:10px}.line h2{font-size:1.1rem}}
+@media(forced-colors:active){#size,#help span{border:2px solid ButtonText}#shop.mark #help{outline:3px dashed Highlight}}
+</style>
+<main>
+<div class="kicker">Footwear shop <span>Tap test</span></div>
+<h1>Which button gets your tap?</h1>
+<p>Tap the middle of <b>Size guide</b>. Then focus that same button with Tab and press Enter.</p>
+<noscript>The example needs JavaScript. The explanation below also works without it.</noscript>
+<fieldset><legend>Choose a version</legend><div class="chooser"><label><input type="radio" name="version" value="original" checked>Original</label><label><input type="radio" name="version" value="revised">Revised</label></div></fieldset>
+<section id="shop" aria-label="Fictional shop with two test buttons">
+ <div class="art"><div class="brand">Field shoes &nbsp; / &nbsp; 01</div>
+ <svg viewBox="0 0 306 152" aria-hidden="true" focusable="false">
+  <ellipse cx="146" cy="128" rx="126" ry="9" fill="#a3bc71"/>
+  <g transform="rotate(-9 152 80)">
+   <path fill="#fff9e8" stroke="#122831" stroke-width="3" d="M25 86Q21 96 25 113Q80 121 117 118Q205 143 275 117L278 100Z"/>
+   <path fill="#142831" d="M23 112Q83 120 117 116Q204 140 276 114L273 123L251 130L244 127L241 132L213 135L209 131L204 136L177 134L172 129L169 133L135 126L128 121L124 124L111 121L25 119Z"/>
+   <path fill="#f7f1e2" stroke="#122831" stroke-width="3" stroke-linejoin="round" d="M25 92L29 42Q31 33 39 35L72 53Q93 65 120 50L131 27L151 31L170 59Q193 77 234 81Q272 83 277 102Q232 120 174 110L105 96Q53 103 25 92Z"/>
+   <path fill="#005646" d="M27 87L30 51L66 62L94 99Q50 100 27 92Z M104 97L145 47L157 57L126 101Z M135 102L165 63L180 73L157 106Z M166 108L187 76L202 82L190 113Z"/>
+   <path fill="#ef6428" d="M195 112Q217 97 231 97L213 80Q272 83 275 101Q246 116 195 112Z M34 36L43 37L79 55L73 64L31 48Z"/>
+   <g fill="none" stroke-linecap="round" stroke="#172832" stroke-width="4"><path d="M141 44L158 38M149 54L166 47M161 62L176 56M174 71L187 65M190 78L199 71"/></g>
+   <circle cx="56" cy="79" r="8" fill="#dfedb1"/><path stroke="#172832" stroke-width="2" d="M28 106L80 109M208 121Q246 121 272 111" fill="none"/>
+  </g>
+ </svg></div>
+ <div class="line"><div><h2>Trail low</h2><p>Pine · Citrus</p></div><button id="size" type="button">Size guide</button></div>
+ <button id="help" type="button"><span>Help</span></button>
+</section>
+<output id="out" role="status" aria-live="polite" aria-atomic="true">Choose either shop button to see what opens.</output>
+<label><input type="checkbox" id="mark">Outline the area that opens Help</label>
+<div class="more">
+<details><summary>What happened?</summary><p>In Original, the transparent part of Help extends down over the centre of Size guide. A tap there opens Help. Keyboard activation goes to the focused button, so Enter still opens the size guide.</p><p>Turn on the outline. Choose Revised and try the centre again. We shortened the active area of Help without changing its visible shape. Also check that Help still works.</p></details>
+<details><summary>No touch screen or keyboard?</summary><p>A mouse click on the centre can substitute for a tap in this demo. If you only use a keyboard, compare both versions with the outline turned on. The result message also describes how far the Help button extends.</p><p>In both versions, Tab moves through Size guide and Help. A visible focus ring makes the active button easier to follow. Test on real devices before drawing conclusions about your own site.</p></details>
+</div>
+<footer>DevWorkroom <span>Fictional shop · Offline</span></footer>
+</main>
+<script>
+'use strict'
+const one=s=>document.querySelector(s),shop=one('#shop'),size=one('#size'),help=one('#help'),mark=one('#mark'),out=one('#out')
+const state=()=>one('input[name=version]:checked').value
+const options={original:{HELP_HIT_HEIGHT_PX:128},revised:{HELP_HIT_HEIGHT_PX:48}}
+function align(){
+ shop.style.setProperty('--top',(size.offsetTop-60)+'px')
+ shop.style.setProperty('--hit',options[state()].HELP_HIT_HEIGHT_PX+'px')
+}
+function explain(){
+ align()
+ shop.classList.toggle('mark',mark.checked)
+ const build=state()==='original'?'Original':'Revised'
+ out.textContent=mark.checked?build+' · Help is '+options[state()].HELP_HIT_HEIGHT_PX+' pixels tall. '+(state()==='original'?'It covers the centre of Size guide.':'It stops above Size guide.'):build+' · Try the centre of Size guide.'
+}
+for(const e of document.querySelectorAll('input')) e.addEventListener('change',explain)
+for(const btn of [size,help])btn.addEventListener('click',()=>{
+ const key=btn===size?'Size guide':'Help'
+ out.textContent=key+' opened. '+(btn===size?'Small 24 cm · Medium 26 cm.':'How can we help with your shoes?')
+})
+new ResizeObserver(align).observe(shop)
+align()
+</script>
+</html>

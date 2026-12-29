@@ -1,0 +1,23 @@
+{
+  "environment": "shoe-demo",
+  "keyId": "2f8ea78becd26e035bcf60138706c6762a17923b2e21dbd286f32a152112d49d",
+  "capturedAt": "2026-12-29T19:23:16.638682+00:00",
+  "entries": [
+    {
+      "name": "GUIDE_HEIGHT_PX",
+      "fingerprint": "c00b1e5bb05614efd73c14918e477cd45a147160a5ca5c7b09f16ccf0077cfaa"
+    },
+    {
+      "name": "GUIDE_WIDTH_PX",
+      "fingerprint": "2d25376600ffb375ecfe949be47f4615635cc747ec85459b3e830a3d148aa655"
+    },
+    {
+      "name": "HELP_HIT_HEIGHT_PX",
+      "fingerprint": "119baf47db96dc3701945a9ef6810d254f0ce0df534d5e7a2d399a02a681a9cc"
+    },
+    {
+      "name": "HELP_VISIBLE_HEIGHT_PX",
+      "fingerprint": "33916bd1fa0f784c6ecd6e94136b3c0ba1a118365644579eba10cc2aca90f542"
+    }
+  ]
+}
