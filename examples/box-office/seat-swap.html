@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+<title>The $48 seat swap · A box office rehearsal</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#fffaef;--ink:#162d33;--green:#a3f3c7;--sun:#ffce67;--clay:#9a361b;--line:#b6c4b5}
+body{margin:0;background:#f0ebde;color:var(--ink);font:1.03rem/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+main{max-width:48rem;margin:auto;padding:1.3rem 1rem 2rem}
+header,section{padding:clamp(1.1rem,4vw,2rem);border-radius:1.2rem}
+header{background:#112f34;color:var(--paper)}
+small,.label,.cap{display:block;font-size:.79rem;line-height:1.35;font-weight:750;letter-spacing:.09em;text-transform:uppercase}
+header .label{display:flex;gap:.6rem;align-items:center;color:var(--green)}
+.label::before{content:"";width:1.35rem;height:.78rem;background:currentColor;clip-path:polygon(0 0,100% 0,100% 38%,91% 50%,100% 62%,100% 100%,0 100%,0 62%,9% 50%,0 38%)}
+h1,h2,h3,p,ol,figure{margin:0}
+h1{font:700 clamp(2.1rem,7.4vw,3.55rem)/1.04 Georgia,serif;letter-spacing:-.036em;margin:1rem 0 1.3rem}
+h1 em{color:var(--sun);font-style:normal}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:.65rem}
+.ticket{background:var(--green);color:var(--ink);border-radius:.73rem;position:relative;text-align:center;overflow:hidden;min-width:0}
+.ticket:last-child{background:var(--sun)}
+.ticket b{display:block;font:900 clamp(2.75rem,11vw,4.5rem)/1.05 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:-.05em}
+.ticket strong{display:block;font-size:1.25rem;border-top:2px dashed #19353988;margin-top:.69rem;padding:.42rem}
+.ticket small{margin:.93rem 0 .25rem}
+.ticket::before,.ticket::after{content:"";background:#112f34;position:absolute;bottom:2.23rem;width:1.1rem;height:1.1rem;border-radius:50%;left:-.55rem}
+.ticket::after{left:auto;right:-.55rem}
+.ticket span{font-weight:650}
+figcaption{font-size:1.06rem;margin-top:1rem;line-height:1.4}
+section{margin-top:.9rem;background:var(--paper);border:1px solid #d3cebf}
+h2{font-size:1.42rem;line-height:1.18;letter-spacing:-.025em;margin-bottom:.56rem}
+h3{font-size:1.03rem;margin-bottom:.25rem}
+.cap{color:var(--clay);margin:0 0 .5rem}
+p+p,ol+p{margin-top:.65rem}
+#play{margin-top:1.1rem;background:#efeadd;border:1px solid var(--line);padding:.9rem;border-radius:.84rem}
+#basket{font-size:1.27rem;font-weight:750;line-height:1.22;margin:.23rem 0 .6rem}
+#message{min-height:2.8em;line-height:1.32}
+button,a{font:inherit;cursor:pointer;font-weight:700;min-height:2.9rem;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+button{background:var(--ink);color:white;border:2px solid var(--ink);padding:.73rem .93rem;border-radius:.55rem;line-height:1.28}
+button:hover{background:#28515b}
+button[aria-disabled=true]{background:none;border-color:#627479;color:#34474d;cursor:default}
+#actions{display:grid;gap:.55rem;margin:1rem 0 .5rem}
+#reset,a{background:none;border:0;color:#13576a;min-width:3rem;text-decoration:underline;text-underline-offset:.25em;padding:0}
+#reset:hover,a:hover{text-decoration-thickness:.16em}
+:focus-visible{outline:3px solid #ab2a55;outline-offset:4px}
+#paper,#debrief{display:none}#report{overflow-wrap:anywhere}
+details{margin-top:.9rem}
+summary{cursor:pointer;font-weight:760;line-height:1.33;padding:.6rem .15rem;min-height:2.9rem}
+ol{padding:0 0 0 1.55rem}
+li{margin:.33rem 0}
+.compare{display:grid;gap:.7rem;margin-block:1rem}
+.compare>div{padding:.85rem 1rem;border-left:5px solid var(--clay);background:#fae3d5}
+.compare>div+div{border-color:#1f6555;background:#ddf3e3}
+footer{font-size:.9rem;margin:1rem .45rem;color:#3b5153}
+[hidden]{display:none!important}
+@media(max-width:360px){main{padding:.65rem}.ticket small{letter-spacing:.04em}.pair{gap:.43rem}}
+@media(max-width:265px){.pair{grid-template-columns:1fr}}
+@media(min-width:600px){.compare{grid-template-columns:1fr 1fr}}
+@page{size:A4;margin:13mm 14mm}
+@media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  main{padding:0;max-width:none}
+  body{background:white;font-size:11.6pt;line-height:1.36}
+  #exercise,details,.screen,footer{display:none}
+  #paper,#debrief{display:block}
+  header{background:var(--ink);padding:17px 22px}
+  h1{font-size:23pt;margin:.41rem 0 .8rem}
+  h1 br{display:none}
+  h1 br::after{content:" "}
+  h1 em{font-style:normal}
+  .ticket{display:flex;align-items:center;justify-content:space-between;gap:.5rem;padding:7px 14px}
+  .ticket strong{margin:0;border:0;border-left:2px dashed var(--ink);padding:0 0 0 .8rem;font-size:16pt}
+  .ticket small{margin:0;font-size:9pt;letter-spacing:.04em}
+  .ticket b{font-size:22pt}
+  .ticket::after,.ticket::before{display:none}
+  figcaption{font-size:11.3pt;margin-top:.8rem}
+  section{padding:0;margin-top:1.3rem;break-inside:avoid;background:none;border:0}
+  h2{font-size:16pt;line-height:1.18;margin-bottom:.34rem}
+  h3{font-size:12pt}
+  .cap, .label{font-size:9pt;margin-bottom:.3rem}
+  .compare{grid-template-columns:1fr 1fr;margin-block:.63rem}
+  .compare>div{padding:.6rem .9rem}
+  ol{margin-top:.55rem;padding-left:1.3rem}
+  #offer{padding:1rem 1.25rem;background:#f1efe8;font-size:10.8pt}
+  #offer h2{display:none}
+  #offer p+p{margin-top:.3rem}
+  a{min-height:0;padding-top:.52rem}
+  a::after{content:" at devworkroom.com";white-space:pre}
+}
+</style>
+<main>
+<header>
+<div class="label">Box office · fictional seats</div>
+<h1>B12 sold. <br>Who chose <em>B14</em>?</h1>
+<figure>
+<div class="pair">
+<div class="ticket"><small>You picked</small><b>B12</b><span>Aisle</span><strong>$48</strong></div>
+<div class="ticket"><small>Basket</small><b>B14</b><span>Centre</span><strong>$48</strong></div>
+</div>
+<figcaption>The buyer needs an aisle seat. A check of the price alone misses the swap.</figcaption>
+</figure>
+</header>
+<section id="exercise" aria-labelledby="exerciseTitle">
+<div class="cap">Two minutes · no real tickets</div>
+<h2 id="exerciseTitle">Try the aisle seat check</h2>
+<p>Press <b>Tab</b> then <b>Enter</b>, or tap. B12 will sell before you can reserve it.</p>
+<noscript><style>#play{display:none}</style>JavaScript is off. The two outcomes and steps are below.</noscript>
+<div id="play">
+<div role="status" aria-atomic="true" id="state">
+<div class="cap" id="build">First build</div>
+<div id="basket">Basket empty · $0</div>
+<div id="message">You want an aisle seat. Start with B12.</div>
+</div>
+<div id="actions"><button id="choose">Choose B12 · aisle · $48</button><button id="check" hidden>Check availability</button><button id="again" hidden>Try the corrected build</button><button id="decline" hidden>Keep my basket empty</button><button id="alternative" hidden>Choose B14 · centre · $48</button></div>
+<button id="reset">Start over</button>
+
+</div>
+</section>
+<section id="paper">
+<div class="cap">Run this in pairs · test system only</div>
+<h2>Can the buyer still choose?</h2>
+<p>One person plays the buyer. The other controls the seating plan. Use a fictional event, test seats and no customer details. Stop before payment.</p>
+<ol>
+<li>Using only the keyboard, choose the aisle seat B12. Confirm the seat number, position and price.</li>
+<li>Have your colleague make B12 unavailable. Check availability again. Leave the other seats alone.</li>
+<li>Read the message and basket before doing anything else. Can you tell what changed, where focus is and what you can choose next?</li>
+</ol>
+</section>
+<section id="report">
+<div class="cap">The worked example</div>
+<h2>Check the seat before the price</h2>
+<p>When B12 sells, the customer should hear or see what changed. The basket should stay empty until they choose another seat.</p>
+<div class="compare">
+<div><h3>First build · wrong seat</h3><p>B14 appears in the basket at $48 without a new choice.</p></div>
+<div><h3>Retest · buyer decides</h3><p>The basket stays empty. The message says B12 is taken and offers B14.</p></div>
+</div>
+<p class="screen">In a test system, have a colleague take B12 before you confirm. Repeat with B12 still available to check that path too. Stop before payment.</p>
+<details open>
+<summary>What to send the ticketing team</summary>
+<ol>
+<li>Use Tab to reach Choose B12, then press Enter.</li>
+<li>Press Tab to reach Check availability. Press Enter.</li>
+<li>B12 is now taken. Before choosing another seat, read the basket and the status message.</li>
+</ol>
+<p>Record the build, the exact message and whether focus is still visible. If you use a screen reader, note what it said separately. Keep names and booking details out of the report.</p>
+</details>
+</section>
+<section id="debrief">
+<div class="cap">Record both results</div>
+<h2>Repeat after the next update</h2>
+<p>Record the build, seat in the basket, exact message and focus position. Note any screen reader announcement separately. Repeat with B12 still available to make sure the original choice also works.</p>
+</section>
+<section id="offer">
+<div class="cap">DevWorkroom · Bug Capsule</div>
+<h2>Keep the steps for the next release</h2>
+<p>We tested these fictional seats using a keyboard. Bug Capsule packaged our first report. We imported it for the retest and updated the build and result without retyping the steps.</p>
+<p>The exercise is free. Bug Capsule requires a subscription. You run the test and review the report for private details before sharing.</p>
+<a href="https://devworkroom.com/?utm_source=workshop&amp;utm_medium=organic&amp;utm_campaign=seat_swap#pricing">Compare DevWorkroom plans</a>
+</section>
+<footer>Fictional training exercise. No real bookings or payments.</footer>
+</main>
+<script>
+const el=id=>document.getElementById(id)
+const choose=el('choose'),check=el('check'),again=el('again'),alternative=el('alternative'),decline=el('decline')
+let fixed=false
+function show(total,message){
+ el('basket').textContent=total
+ el('message').textContent=message
+}
+function reset(retest){
+ fixed=retest
+ el('build').textContent=fixed?'Corrected build':'First build'
+ show('Basket empty · $0','You want an aisle seat. Start with B12.')
+ choose.hidden=false
+ for(const control of [choose,check,alternative,decline])control.removeAttribute('aria-disabled')
+ alternative.textContent='Choose B14 · centre · $48'
+ check.hidden=again.hidden=alternative.hidden=decline.hidden=true
+ choose.focus()
+}
+choose.onclick=()=>{
+ if(choose.hasAttribute('aria-disabled'))return
+ choose.setAttribute('aria-disabled','true')
+ show('Basket empty · $0','B12 selected · aisle · $48. Check whether it is still available.')
+ check.hidden=false
+}
+check.onclick=()=>{
+ if(check.hasAttribute('aria-disabled'))return
+ check.setAttribute('aria-disabled','true')
+ if(fixed){
+  show('Basket empty · $0','B12 is taken. B14 is a centre seat at $48. Choose it only if it suits you.')
+  alternative.hidden=decline.hidden=false
+ }else{
+  show('Basket B14 · $48','B12 is taken. The first build added B14 without asking. Your aisle seat became a centre seat.')
+  again.hidden=false
+ }
+ choose.hidden=true
+
+}
+again.onclick=()=>reset(true)
+decline.onclick=()=>{
+ if(decline.hasAttribute('aria-disabled'))return
+ decline.setAttribute('aria-disabled','true')
+ alternative.hidden=true
+ show('Basket empty · $0','You declined the centre seat. No booking was made.')
+}
+alternative.onclick=()=>{
+ if(alternative.hasAttribute('aria-disabled'))return
+ alternative.setAttribute('aria-disabled','true')
+ decline.hidden=true
+ show('Basket B14 · $48','You chose the centre seat yourself. The seat changed only after you confirmed it.')
+ alternative.textContent='B14 selected · centre · $48'
+}
+el('reset').onclick=()=>reset(false)
+</script>
+</html>
